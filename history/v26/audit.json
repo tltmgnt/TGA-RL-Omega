@@ -1,0 +1,18 @@
+{
+  "aggregate_records": 35,
+  "dual_checks": 7265,
+  "exhaustive_assignments": 147456,
+  "exhaustive_bounds": 36,
+  "nodes": 4680,
+  "permutation_checks": 72,
+  "permutation_max": 8.940696716308594e-8,
+  "prior_ids": 315,
+  "promotion": {
+    "neural_adaptive": false,
+    "neural_rl": false
+  },
+  "status": "PASS",
+  "tasks": 57,
+  "test_replays": 504,
+  "validation_replays": 81
+}

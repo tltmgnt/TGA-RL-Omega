@@ -29,3 +29,9 @@ Historical reports are preserved for traceability, including negative results. T
 | v2.3 | Mini-bucket approximate decomposition | [README](../history/v23/README.md) · [results](../history/v23/results.json) |
 | v2.4 | Adaptive mathematical bounds | [README](../history/v24/README.md) · [results](../history/v24/results.json) |
 | v2.5 | Persistent optimization certificate memory | [README](../history/v25/README.md) · [results](../history/v25/results.json) |
+
+## v2.6 — Neural Optimization Pretraining
+
+[Executable experiment](../experiments/v26/README.md) · [results](../history/v26/results.json) · [audit](../history/v26/audit.json).
+
+Experimental candidate rejected by the validation gate; v2.5 remains incumbent. The separate v2.6 archive is not part of the v0.1–v2.5 archive manifest. Archive SHA-256: `326ca351b57c1308fd0e95b7eefcc5c7cf9343232a2d35d696e2092795ab8917`.

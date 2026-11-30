@@ -19,6 +19,21 @@ python reproduce.py audit
 
 Use Python 3.11 or 3.12, with assertions enabled. Generated traces and SQLite data are placed in the experiment's run directory and are not committed. Runtime depends on hardware. The run command regenerates the prior exclusion list and executes the benchmark; audit replays it. The test command runs six unit tests. The numerical LP solver proposes multipliers; exact integer arithmetic checks their upper bounds.
 
+## Experimental neural optimization (v2.6)
+
+[experiments/v26](experiments/v26) adds bipartite neural dual prediction, exact witness evaluation and Q-learning for LP escalation. Both learned candidates failed validation promotion; v2.5 remains the default. Run the experimental benchmark separately:
+
+```sh
+python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r experiments/v26/requirements.txt
+cd experiments/v26
+python -m unittest -v test_v26
+python experiment.py
+python audit_v26.py
+```
+
+See [v2.6 results](history/v26/README.md) and [local audit](history/v26/audit.json). The v0.1–v2.5 archive manifest remains unchanged.
+
 ## Research history
 
 See [research catalog](docs/RESEARCH.md) and the historical source/report snapshots under history/. The individual original archives contain complete earlier programs, dependency snapshots, checkpoints, datasets, traces and audits. They are not all vendored in this repository. Use the separately distributed archive bundle and [archive manifest](docs/archives.json) to restore those original releases. Do not treat an excerpt under history/ as a standalone runnable release.
