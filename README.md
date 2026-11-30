@@ -1,2 +1,38 @@
-# TGA-RL-Omega
-A research framework integrating topology-guided reinforcement learning, neural pretraining, algorithmic reasoning, persistent mathematical memory and certified neuro-symbolic optimization through evidence-gated learning and computational assurance.
+# TGA-RL Ω — Topology-Governed Learning and Reasoning
+
+An experimental framework for Topological Gap Analysis (TGA), reinforcement learning, neural pretraining, mathematical reasoning and certified neuro-symbolic optimization.
+
+**Learn → Reason → Optimize → Verify → Remember → Adapt.**
+
+## Quick start
+
+The complete executable v2.5 source is in [experiments/v25](experiments/v25). It regenerates the synthetic reservation corpus, compares six bounded search policies, and checks feasible assignments, integer dual witnesses, and unresolved search frontiers.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r experiments/v25/requirements.txt
+python reproduce.py test
+python reproduce.py run
+python reproduce.py audit
+```
+
+Use Python 3.11 or 3.12, with assertions enabled. Generated traces and SQLite data are placed in the experiment's run directory and are not committed. Runtime depends on hardware. The run command regenerates the prior exclusion list and executes the benchmark; audit replays it. The test command runs six unit tests. The numerical LP solver proposes multipliers; exact integer arithmetic checks their upper bounds.
+
+## Research history
+
+See [research catalog](docs/RESEARCH.md) and the historical source/report snapshots under history/. The individual original archives contain complete earlier programs, dependency snapshots, checkpoints, datasets, traces and audits. They are not all vendored in this repository. Use the separately distributed archive bundle and [archive manifest](docs/archives.json) to restore those original releases. Do not treat an excerpt under history/ as a standalone runnable release.
+
+## Evidence and limits
+
+v2.5: 72 synthetic optimization instances, 48 held-out workloads, 288 search replays and 7,466 dual-witness checks in the local audit. Mean certified gaps: cheap bounds 23.32%, one root LP plus witness reuse 16.19%, adaptive LP 14.61%, fresh LP 14.27%. These are upper-bound-relative gaps, not regret against known optima. Adaptive reuse reduces LP calls relative to fresh LP but cross-instance memory adds no measured benefit to the adaptive controller. See the original experiment documentation and results for full caveats.
+
+Earlier releases investigate graph-policy supervised pretraining, RL, Horn proof search, persistent homology, uncertainty routing, recurrent algorithmic reasoning and combinatorial optimization. They include negative findings; no general superiority over classical algorithms or foundation-model training is claimed.
+
+## Interoperability
+
+Targets: [ResearchOS/TECT](https://github.com/tltmgnt/ResearchOs), [MathOS](https://github.com/tltmgnt/MathOS), [TruthAI](https://github.com/tltmgnt/TruthAi), ManufacturingOS and QuantumOS. Historical TECT scenarios and adapters are handoff prototypes, not native execution evidence. Lean kernel replay, independent review and production integration remain open.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).

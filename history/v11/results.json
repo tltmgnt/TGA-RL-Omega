@@ -1,0 +1,321 @@
+{
+  "parameters": 288,
+  "training_tasks": 340,
+  "corpus_actions": 2883,
+  "losses": {
+    "11": [
+      0.4770741619476113,
+      0.4054617147312497,
+      0.4004807521663185,
+      0.39773091971869173,
+      0.3967740765903396,
+      0.39588511737616
+    ],
+    "22": [
+      0.48749478970603843,
+      0.40549737991043877,
+      0.399048326361735,
+      0.39639711336811123,
+      0.3937560292317975,
+      0.39214751552828664
+    ],
+    "33": [
+      0.47364837695887385,
+      0.40326155031893635,
+      0.3988840827558382,
+      0.39699710645627806,
+      0.3955106285579676,
+      0.3940094715574049
+    ]
+  },
+  "results": [
+    {
+      "domain": "grid",
+      "split": "ood",
+      "method": "random",
+      "n": 300,
+      "resolved": 101,
+      "rate": 0.33666666666666667,
+      "mean_actions": 42.236666666666665
+    },
+    {
+      "domain": "grid",
+      "split": "ood",
+      "method": "shared_bc",
+      "n": 300,
+      "resolved": 243,
+      "rate": 0.81,
+      "mean_actions": 15.01
+    },
+    {
+      "domain": "grid",
+      "split": "ood",
+      "method": "shared_bc_rl",
+      "n": 300,
+      "resolved": 243,
+      "rate": 0.81,
+      "mean_actions": 15.01
+    },
+    {
+      "domain": "grid",
+      "split": "ood",
+      "method": "symbolic",
+      "n": 300,
+      "resolved": 300,
+      "rate": 1.0,
+      "mean_actions": 6.61
+    },
+    {
+      "domain": "grid",
+      "split": "test",
+      "method": "random",
+      "n": 300,
+      "resolved": 85,
+      "rate": 0.2833333333333333,
+      "mean_actions": 43.33
+    },
+    {
+      "domain": "grid",
+      "split": "test",
+      "method": "shared_bc",
+      "n": 300,
+      "resolved": 263,
+      "rate": 0.8766666666666667,
+      "mean_actions": 12.053333333333333
+    },
+    {
+      "domain": "grid",
+      "split": "test",
+      "method": "shared_bc_rl",
+      "n": 300,
+      "resolved": 262,
+      "rate": 0.8733333333333333,
+      "mean_actions": 12.186666666666667
+    },
+    {
+      "domain": "grid",
+      "split": "test",
+      "method": "symbolic",
+      "n": 300,
+      "resolved": 300,
+      "rate": 1.0,
+      "mean_actions": 6.48
+    },
+    {
+      "domain": "grid",
+      "split": "validation",
+      "method": "random",
+      "n": 180,
+      "resolved": 65,
+      "rate": 0.3611111111111111,
+      "mean_actions": 41.15555555555556
+    },
+    {
+      "domain": "grid",
+      "split": "validation",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 176,
+      "rate": 0.9777777777777777,
+      "mean_actions": 7.627777777777778
+    },
+    {
+      "domain": "grid",
+      "split": "validation",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 176,
+      "rate": 0.9777777777777777,
+      "mean_actions": 7.627777777777778
+    },
+    {
+      "domain": "grid",
+      "split": "validation",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 6.016666666666667
+    },
+    {
+      "domain": "horn",
+      "split": "cyclic",
+      "method": "random",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.833333333333336
+    },
+    {
+      "domain": "horn",
+      "split": "cyclic",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.833333333333336
+    },
+    {
+      "domain": "horn",
+      "split": "cyclic",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.833333333333336
+    },
+    {
+      "domain": "horn",
+      "split": "cyclic",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.833333333333336
+    },
+    {
+      "domain": "horn",
+      "split": "deep",
+      "method": "random",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.03333333333333
+    },
+    {
+      "domain": "horn",
+      "split": "deep",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.03333333333333
+    },
+    {
+      "domain": "horn",
+      "split": "deep",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.03333333333333
+    },
+    {
+      "domain": "horn",
+      "split": "deep",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 44.03333333333333
+    },
+    {
+      "domain": "horn",
+      "split": "random_shift",
+      "method": "random",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 14.411111111111111
+    },
+    {
+      "domain": "horn",
+      "split": "random_shift",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.655555555555555
+    },
+    {
+      "domain": "horn",
+      "split": "random_shift",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.655555555555555
+    },
+    {
+      "domain": "horn",
+      "split": "random_shift",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.316666666666666
+    },
+    {
+      "domain": "horn",
+      "split": "standard",
+      "method": "random",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 16.57777777777778
+    },
+    {
+      "domain": "horn",
+      "split": "standard",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 16.6
+    },
+    {
+      "domain": "horn",
+      "split": "standard",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 16.6
+    },
+    {
+      "domain": "horn",
+      "split": "standard",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 16.6
+    },
+    {
+      "domain": "horn",
+      "split": "validation",
+      "method": "random",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.15
+    },
+    {
+      "domain": "horn",
+      "split": "validation",
+      "method": "shared_bc",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.016666666666667
+    },
+    {
+      "domain": "horn",
+      "split": "validation",
+      "method": "shared_bc_rl",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.016666666666667
+    },
+    {
+      "domain": "horn",
+      "split": "validation",
+      "method": "symbolic",
+      "n": 180,
+      "resolved": 180,
+      "rate": 1.0,
+      "mean_actions": 11.016666666666667
+    }
+  ]
+}

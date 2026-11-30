@@ -1,0 +1,229 @@
+{
+  "bootstrap": [
+    {
+      "ci95": [
+        -0.014733633819461805,
+        0.029687757775796852
+      ],
+      "difference": 0.006163021086123588,
+      "group": "all",
+      "maps": 73,
+      "target": "success"
+    },
+    {
+      "ci95": [
+        -0.01894979889911608,
+        0.01045800357319247
+      ],
+      "difference": -0.0016913530699335562,
+      "group": 0,
+      "maps": 37,
+      "target": "success"
+    },
+    {
+      "ci95": [
+        -0.021062701071176058,
+        0.04948309836463248
+      ],
+      "difference": 0.013709380569394176,
+      "group": 1,
+      "maps": 36,
+      "target": "success"
+    },
+    {
+      "ci95": [
+        -0.009069997864059123,
+        0.003714772239632134
+      ],
+      "difference": -0.002941805872812721,
+      "group": "all",
+      "maps": 73,
+      "target": "shift"
+    }
+  ],
+  "diagnostics": [
+    {
+      "auc": 0.6294791666666667,
+      "brier": 0.24010228448201815,
+      "ece": 0.16803063904001134,
+      "group": "all",
+      "kind": "confidence",
+      "log_loss": 0.6784963557834256,
+      "n": 200,
+      "positive": 120,
+      "selected_fraction": 0.74,
+      "selected_positive_rate": 0.6621621621621622,
+      "target": "success",
+      "threshold": 0.45605424636088476
+    },
+    {
+      "auc": 0.5490410958904108,
+      "brier": 0.23563773791223855,
+      "ece": 0.21502690114216352,
+      "group": 0,
+      "kind": "confidence",
+      "log_loss": 0.6730331560128875,
+      "n": 98,
+      "positive": 73,
+      "selected_fraction": 0.8367346938775511,
+      "selected_positive_rate": 0.7560975609756098,
+      "target": "success",
+      "threshold": 0.45605424636088476
+    },
+    {
+      "auc": 0.6352030947775629,
+      "brier": 0.24439175079415928,
+      "ece": 0.17366732124340173,
+      "group": 1,
+      "kind": "confidence",
+      "log_loss": 0.6837453124257072,
+      "n": 102,
+      "positive": 47,
+      "selected_fraction": 0.6470588235294118,
+      "selected_positive_rate": 0.5454545454545454,
+      "target": "success",
+      "threshold": 0.45605424636088476
+    },
+    {
+      "auc": 0.9190624999999999,
+      "brier": 0.1218812068154192,
+      "ece": 0.0990325133462767,
+      "group": "all",
+      "kind": "conventional",
+      "log_loss": 0.3576509277752286,
+      "n": 200,
+      "positive": 120,
+      "selected_fraction": 0.665,
+      "selected_positive_rate": 0.8345864661654135,
+      "target": "success",
+      "threshold": 0.30173857028808543
+    },
+    {
+      "auc": 0.9145205479452054,
+      "brier": 0.10860590670403399,
+      "ece": 0.0690012999826502,
+      "group": 0,
+      "kind": "conventional",
+      "log_loss": 0.3356243776525844,
+      "n": 98,
+      "positive": 73,
+      "selected_fraction": 0.8571428571428571,
+      "selected_positive_rate": 0.8452380952380952,
+      "target": "success",
+      "threshold": 0.30173857028808543
+    },
+    {
+      "auc": 0.9230174081237911,
+      "brier": 0.13463590692243635,
+      "ece": 0.16301961271599233,
+      "group": 1,
+      "kind": "conventional",
+      "log_loss": 0.3788136916185534,
+      "n": 102,
+      "positive": 47,
+      "selected_fraction": 0.4803921568627451,
+      "selected_positive_rate": 0.8163265306122449,
+      "target": "success",
+      "threshold": 0.30173857028808543
+    },
+    {
+      "auc": 0.9052083333333334,
+      "brier": 0.12804422790154277,
+      "ece": 0.10055690987340424,
+      "group": "all",
+      "kind": "topological",
+      "log_loss": 0.3812086037383381,
+      "n": 200,
+      "positive": 120,
+      "selected_fraction": 0.635,
+      "selected_positive_rate": 0.8267716535433071,
+      "target": "success",
+      "threshold": 0.3970290918431536
+    },
+    {
+      "auc": 0.9041095890410958,
+      "brier": 0.10691455363410042,
+      "ece": 0.08075904129927218,
+      "group": 0,
+      "kind": "topological",
+      "log_loss": 0.3311225835248994,
+      "n": 98,
+      "positive": 73,
+      "selected_fraction": 0.8673469387755102,
+      "selected_positive_rate": 0.8352941176470589,
+      "target": "success",
+      "threshold": 0.3970290918431536
+    },
+    {
+      "auc": 0.902127659574468,
+      "brier": 0.14834528749183054,
+      "ece": 0.15862696560669756,
+      "group": 1,
+      "kind": "topological",
+      "log_loss": 0.4293304662963479,
+      "n": 102,
+      "positive": 47,
+      "selected_fraction": 0.4117647058823529,
+      "selected_positive_rate": 0.8095238095238095,
+      "target": "success",
+      "threshold": 0.3970290918431536
+    },
+    {
+      "auc": 0.4439775910364146,
+      "brier": 0.28136336879548046,
+      "ece": 0.19223298376310294,
+      "group": "all",
+      "kind": "confidence",
+      "log_loss": 0.7612374502484985,
+      "n": 200,
+      "positive": 102,
+      "selected_fraction": 0.19,
+      "selected_positive_rate": 0.39473684210526316,
+      "target": "shift",
+      "threshold": 0.6846336536832024
+    },
+    {
+      "auc": 0.9807923169267707,
+      "brier": 0.09455876541019258,
+      "ece": 0.14073739149268208,
+      "group": "all",
+      "kind": "conventional",
+      "log_loss": 0.3066684882217519,
+      "n": 200,
+      "positive": 102,
+      "selected_fraction": 0.395,
+      "selected_positive_rate": 0.9873417721518988,
+      "target": "shift",
+      "threshold": 0.9543805635362561
+    },
+    {
+      "auc": 0.9871948779511804,
+      "brier": 0.09161695953737987,
+      "ece": 0.14048748793050755,
+      "group": "all",
+      "kind": "topological",
+      "log_loss": 0.2936905831249739,
+      "n": 200,
+      "positive": 102,
+      "selected_fraction": 0.435,
+      "selected_positive_rate": 0.9770114942528736,
+      "target": "shift",
+      "threshold": 0.927706778001771
+    }
+  ],
+  "eligible": 415,
+  "nav": [
+    {
+      "n": 450,
+      "shift": 0,
+      "success": 0.9444444444444444
+    },
+    {
+      "n": 450,
+      "shift": 1,
+      "success": 0.8777777777777778
+    }
+  ],
+  "tasks": 600,
+  "traces": 1800
+}

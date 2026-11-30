@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+experiments/*/run/*
+!experiments/*/run/.gitkeep
+archives/
+restored/

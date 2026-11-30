@@ -1,0 +1,155 @@
+{
+  "schema": "tga-rl-omega/archive-manifest/v1",
+  "releases": [
+    {
+      "version": "v0.1",
+      "filename": "tga_rl_omega_pilot.zip",
+      "sha256": "83f950f189fef6a053d2c517379dd80e00830e1841891d4a3537a17597c16966",
+      "title": "Graph navigation and graph-distance RL"
+    },
+    {
+      "version": "v0.2",
+      "filename": "tga_rl_omega_v02.zip",
+      "sha256": "221456e03b82b63c52c11126f0870f5e86e91e7d7c96d43b3fd14e9113f19d71",
+      "title": "Causal Transformer demonstration pretraining"
+    },
+    {
+      "version": "v0.3",
+      "filename": "tga_rl_omega_v03.zip",
+      "sha256": "50dec39dc31ce4ec84640be834f44d7f040adcf3ac66ba030203122d735e3944",
+      "title": "Graph-native policy learning"
+    },
+    {
+      "version": "v0.4",
+      "filename": "tga_rl_omega_v04.zip",
+      "sha256": "da516101e12c8d326873f9849cc86d5734856aa4936c2a28045bb3c5ca685ddd",
+      "title": "Corrective learning and conservative checkpoint selection"
+    },
+    {
+      "version": "v0.5",
+      "filename": "tga_rl_omega_v05.zip",
+      "sha256": "49ef61cad7f2b3c3809bfa12a1c56dcf6fa0a10da869c666b6a7271974ebd45a",
+      "title": "Definite-Horn proof search and countermodels"
+    },
+    {
+      "version": "v0.6",
+      "filename": "tga_rl_omega_v06.zip",
+      "sha256": "55339c60eadddd0703527e8d16b7f2624dc298e5c63b93315f1056871265388c",
+      "title": "Hierarchical proof search and lemma reuse"
+    },
+    {
+      "version": "v0.7",
+      "filename": "tga_rl_omega_v07.zip",
+      "sha256": "5165b928decdc8e31cf94bbaac32f08230fbaa2b47a6c4fa018acfb7b7cbc56e",
+      "title": "Cycle-aware reasoning and strategy learning"
+    },
+    {
+      "version": "v0.8",
+      "filename": "tga_rl_omega_v08.zip",
+      "sha256": "4b32749b42a8bfc1b0be25b3d950fe772c90f1516e47419dfbc95d8642a5703f",
+      "title": "Multi-step computational resource control"
+    },
+    {
+      "version": "v0.9",
+      "filename": "tga_rl_omega_v09.zip",
+      "sha256": "362188e4c96ec2c48db41c1735d63e8eaaa4d688e6a54f63a3396d27c6dc6a4c",
+      "title": "Persistent proof-backed pattern memory"
+    },
+    {
+      "version": "v1.0",
+      "filename": "tga_rl_omega_v10.zip",
+      "sha256": "039d7c50f7f67fea8507bc27824e892f30801ea2a6f17cd37b15739870221799",
+      "title": "Indexed memory and schema discovery"
+    },
+    {
+      "version": "v1.1",
+      "filename": "tga_rl_omega_v11.zip",
+      "sha256": "e0486225d99d23d5412c20468715bc3e4e91a1a833dcbb98dac0415911ead9d2",
+      "title": "Unified training and TECT handoff"
+    },
+    {
+      "version": "v1.2",
+      "filename": "tga_rl_omega_v12.zip",
+      "sha256": "1ddfdc8ad97ddeb67a713168ec1f4ef251ef713cdc24005d89dda7eb02722532",
+      "title": "Persistent homology diagnostics and calibration"
+    },
+    {
+      "version": "v1.3",
+      "filename": "tga_rl_omega_v13.zip",
+      "sha256": "90e5ea445c197096131ddad9a5abdda9bac0942439a6621a80e703464653a1bd",
+      "title": "Uncertainty-aware neural-symbolic routing"
+    },
+    {
+      "version": "v1.4",
+      "filename": "tga_rl_omega_v14.zip",
+      "sha256": "a777395c229625a03695ee924d1dfb444fb708934f76948e7cd0248f10fa68be",
+      "title": "Differentiable topological training"
+    },
+    {
+      "version": "v1.5",
+      "filename": "tga_rl_omega_v15.zip",
+      "sha256": "8ca9c23a55c82d067ceb5d63e5e0ef8ada8986ce72d3f3d6183d6965b8c55aec",
+      "title": "Variable-depth graph reasoning and shaped RL"
+    },
+    {
+      "version": "v1.6",
+      "filename": "tga_rl_omega_v16.zip",
+      "sha256": "27c1c1ff790773cff09709ebe2bb5a2b6569cbdfd3db0864aa3e8ef633636a82",
+      "title": "Adaptive halting and admissible learned heuristics"
+    },
+    {
+      "version": "v1.7",
+      "filename": "tga_rl_omega_v17.zip",
+      "sha256": "230e9a73e160b85d970d4f03782983d8c1bdcd5c82f856a3e8f629db643a344b",
+      "title": "Recurrent stability and contraction"
+    },
+    {
+      "version": "v1.8",
+      "filename": "tga_rl_omega_v18.zip",
+      "sha256": "9ac6ff7a43397b959f8bbb76f20c9ac46a36676cd5b9a8318a441b0f2a05ca47",
+      "title": "Monotone algorithmic recurrence and multi-query reasoning"
+    },
+    {
+      "version": "v1.9",
+      "filename": "tga_rl_omega_v19.zip",
+      "sha256": "61017b4d02478ec87663d7a3e046c5b88e91167872aafa48ae7263fa9dc9df2f",
+      "title": "Precedence-constrained combinatorial optimization"
+    },
+    {
+      "version": "v2.0",
+      "filename": "tga_rl_omega_v20.zip",
+      "sha256": "532f4113fb6b17bc82aab5334dd9e58ac296f0d0778bbc092e26c147e3534e62",
+      "title": "Multi-resource LP-certified optimization"
+    },
+    {
+      "version": "v2.1",
+      "filename": "tga_rl_omega_v21.zip",
+      "sha256": "9d8f34e61a66c7dbaaf3d5e66045ac5f4a428b4d7c2a694ea308415909e0cd47",
+      "title": "Job-shop scheduling and solver portfolios"
+    },
+    {
+      "version": "v2.2",
+      "filename": "tga_rl_omega_v22.zip",
+      "sha256": "8d40a687596cd0f7d341eb7fba24a0cf7bb37291dd0be2a52aa7c580dba3027e",
+      "title": "Exact constraint decomposition"
+    },
+    {
+      "version": "v2.3",
+      "filename": "tga_rl_omega_v23.zip",
+      "sha256": "c3d9e205bc4186c2ee9b6e5e7db9d6e59bca8ade5d27bb1cc51e715d1589d160",
+      "title": "Mini-bucket approximate decomposition"
+    },
+    {
+      "version": "v2.4",
+      "filename": "tga_rl_omega_v24.zip",
+      "sha256": "7fef2ceb9c425dd88a7f064b13560d96bfa7a5ac494266a4ef425985412d49c0",
+      "title": "Adaptive mathematical bounds"
+    },
+    {
+      "version": "v2.5",
+      "filename": "tga_rl_omega_v25.zip",
+      "sha256": "cb1a580bf3acfee2691979975216e999579fbd3a3e7d1690bf253de5af5489b6",
+      "title": "Persistent optimization certificate memory"
+    }
+  ]
+}

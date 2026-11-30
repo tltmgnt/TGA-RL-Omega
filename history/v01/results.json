@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "corpus_sha256": "1bb1230419cb82f28bff6015d0c17adb856c213d5d2bb14338c20f0e01924c94",
+  "episodes_per_rl_arm": 4000,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizon": 50,
+  "gamma": 0.97,
+  "demonstration_tasks": 180,
+  "demonstration_actions": 1133,
+  "summary": {
+    "untrained": {
+      "test": {
+        "mean_success_rate": 0.22666666666666666,
+        "seed_sd": 0.011547005383792509,
+        "seed_rates": [
+          0.22,
+          0.24,
+          0.22
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.18666666666666668,
+        "seed_sd": 0.03214550253664319,
+        "seed_rates": [
+          0.2,
+          0.15,
+          0.21
+        ]
+      },
+      "mean_training_transitions": 0
+    },
+    "demonstration_only": {
+      "test": {
+        "mean_success_rate": 0.7633333333333333,
+        "seed_sd": 0.005773502691896263,
+        "seed_rates": [
+          0.76,
+          0.77,
+          0.76
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.6433333333333333,
+        "seed_sd": 0.005773502691896263,
+        "seed_rates": [
+          0.65,
+          0.64,
+          0.64
+        ]
+      },
+      "mean_training_transitions": 0
+    },
+    "rl": {
+      "test": {
+        "mean_success_rate": 0.4,
+        "seed_sd": 0.06999999999999998,
+        "seed_rates": [
+          0.33,
+          0.4,
+          0.47
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.38333333333333336,
+        "seed_sd": 0.01527525231651948,
+        "seed_rates": [
+          0.38,
+          0.37,
+          0.4
+        ]
+      },
+      "mean_training_transitions": 91762.66666666667
+    },
+    "shaped_rl": {
+      "test": {
+        "mean_success_rate": 0.6833333333333333,
+        "seed_sd": 0.030550504633038898,
+        "seed_rates": [
+          0.69,
+          0.65,
+          0.71
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.6066666666666667,
+        "seed_sd": 0.03511884584284249,
+        "seed_rates": [
+          0.64,
+          0.61,
+          0.57
+        ]
+      },
+      "mean_training_transitions": 66524
+    },
+    "demo_rl": {
+      "test": {
+        "mean_success_rate": 0.4666666666666667,
+        "seed_sd": 0.08144527815247081,
+        "seed_rates": [
+          0.56,
+          0.43,
+          0.41
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.41,
+        "seed_sd": 0.06928203230275509,
+        "seed_rates": [
+          0.49,
+          0.37,
+          0.37
+        ]
+      },
+      "mean_training_transitions": 79909.33333333333
+    },
+    "demo_shaped_rl": {
+      "test": {
+        "mean_success_rate": 0.7533333333333333,
+        "seed_sd": 0.025166114784235853,
+        "seed_rates": [
+          0.75,
+          0.73,
+          0.78
+        ]
+      },
+      "ood": {
+        "mean_success_rate": 0.63,
+        "seed_sd": 0.040000000000000036,
+        "seed_rates": [
+          0.63,
+          0.59,
+          0.67
+        ]
+      },
+      "mean_training_transitions": 63114.666666666664
+    }
+  },
+  "runs": [
+    {
+      "arm": "untrained",
+      "seed": 11,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 22,
+        "success_rate": 0.22,
+        "mean_success_steps": 24.772727272727273,
+        "mean_path_efficiency_successes": 0.27045506236941436,
+        "collision_rate": 0.2953880764904387,
+        "evaluation_transitions": 4445
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 20,
+        "success_rate": 0.2,
+        "mean_success_steps": 30.9,
+        "mean_path_efficiency_successes": 0.20292158360931734,
+        "collision_rate": 0.38653096578605456,
+        "evaluation_transitions": 4618
+      }
+    },
+    {
+      "arm": "demonstration_only",
+      "seed": 11,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 76,
+        "success_rate": 0.76,
+        "mean_success_steps": 6.671052631578948,
+        "mean_path_efficiency_successes": 0.8985611073652869,
+        "collision_rate": 0.2401874633860574,
+        "evaluation_transitions": 1707
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 65,
+        "success_rate": 0.65,
+        "mean_success_steps": 8.323076923076924,
+        "mean_path_efficiency_successes": 0.8318324410632103,
+        "collision_rate": 0.2671322566564819,
+        "evaluation_transitions": 2291
+      }
+    },
+    {
+      "arm": "rl",
+      "seed": 11,
+      "training": {
+        "episodes": 4000,
+        "transitions": 96560,
+        "training_successes": 2900
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 33,
+        "success_rate": 0.33,
+        "mean_success_steps": 5.96969696969697,
+        "mean_path_efficiency_successes": 0.8961038961038961,
+        "collision_rate": 0.07245559627854525,
+        "evaluation_transitions": 3547
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 38,
+        "success_rate": 0.38,
+        "mean_success_steps": 6.552631578947368,
+        "mean_path_efficiency_successes": 0.9488408521303258,
+        "collision_rate": 0.11406389967154375,
+        "evaluation_transitions": 3349
+      }
+    },
+    {
+      "arm": "shaped_rl",
+      "seed": 11,
+      "training": {
+        "episodes": 4000,
+        "transitions": 68998,
+        "training_successes": 3527
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 69,
+        "success_rate": 0.69,
+        "mean_success_steps": 5.884057971014493,
+        "mean_path_efficiency_successes": 0.969402095489052,
+        "collision_rate": 0.009202453987730062,
+        "evaluation_transitions": 1956
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 64,
+        "success_rate": 0.64,
+        "mean_success_steps": 6.140625,
+        "mean_path_efficiency_successes": 0.960414411976912,
+        "collision_rate": 0.09621523027815777,
+        "evaluation_transitions": 2193
+      }
+    },
+    {
+      "arm": "demo_rl",
+      "seed": 11,
+      "training": {
+        "episodes": 4000,
+        "transitions": 80116,
+        "training_successes": 3318
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 56,
+        "success_rate": 0.56,
+        "mean_success_steps": 6,
+        "mean_path_efficiency_successes": 0.9642928004535147,
+        "collision_rate": 0.04258675078864353,
+        "evaluation_transitions": 2536
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 49,
+        "success_rate": 0.49,
+        "mean_success_steps": 5.918367346938775,
+        "mean_path_efficiency_successes": 0.9451490119857466,
+        "collision_rate": 0.11690140845070422,
+        "evaluation_transitions": 2840
+      }
+    },
+    {
+      "arm": "demo_shaped_rl",
+      "seed": 11,
+      "training": {
+        "episodes": 4000,
+        "transitions": 64703,
+        "training_successes": 3630
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 75,
+        "success_rate": 0.75,
+        "mean_success_steps": 6.32,
+        "mean_path_efficiency_successes": 0.9594795993056863,
+        "collision_rate": 0.06554524361948956,
+        "evaluation_transitions": 1724
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 63,
+        "success_rate": 0.63,
+        "mean_success_steps": 6.619047619047619,
+        "mean_path_efficiency_successes": 0.9471995464852607,
+        "collision_rate": 0.0674900749889722,
+        "evaluation_transitions": 2267
+      }
+    },
+    {
+      "arm": "untrained",
+      "seed": 22,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 24,
+        "success_rate": 0.24,
+        "mean_success_steps": 24.75,
+        "mean_path_efficiency_successes": 0.24456964247192295,
+        "collision_rate": 0.30245789713245336,
+        "evaluation_transitions": 4394
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 15,
+        "success_rate": 0.15,
+        "mean_success_steps": 30.133333333333333,
+        "mean_path_efficiency_successes": 0.20284158679020514,
+        "collision_rate": 0.37303275202041686,
+        "evaluation_transitions": 4702
+      }
+    },
+    {
+      "arm": "demonstration_only",
+      "seed": 22,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 77,
+        "success_rate": 0.77,
+        "mean_success_steps": 6.753246753246753,
+        "mean_path_efficiency_successes": 0.8894941998838103,
+        "collision_rate": 0.25269461077844313,
+        "evaluation_transitions": 1670
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 64,
+        "success_rate": 0.64,
+        "mean_success_steps": 9.453125,
+        "mean_path_efficiency_successes": 0.7868513937097045,
+        "collision_rate": 0.28731808731808733,
+        "evaluation_transitions": 2405
+      }
+    },
+    {
+      "arm": "rl",
+      "seed": 22,
+      "training": {
+        "episodes": 4000,
+        "transitions": 88800,
+        "training_successes": 3086
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 40,
+        "success_rate": 0.4,
+        "mean_success_steps": 5.35,
+        "mean_path_efficiency_successes": 0.9583116883116883,
+        "collision_rate": 0.04947106409458619,
+        "evaluation_transitions": 3214
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 37,
+        "success_rate": 0.37,
+        "mean_success_steps": 5.648648648648648,
+        "mean_path_efficiency_successes": 0.9513299013299014,
+        "collision_rate": 0.04763322417386127,
+        "evaluation_transitions": 3359
+      }
+    },
+    {
+      "arm": "shaped_rl",
+      "seed": 22,
+      "training": {
+        "episodes": 4000,
+        "transitions": 64551,
+        "training_successes": 3632
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 65,
+        "success_rate": 0.65,
+        "mean_success_steps": 5.661538461538462,
+        "mean_path_efficiency_successes": 0.9805250305250305,
+        "collision_rate": 0.024079320113314446,
+        "evaluation_transitions": 2118
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 61,
+        "success_rate": 0.61,
+        "mean_success_steps": 5.80327868852459,
+        "mean_path_efficiency_successes": 0.9873536299765808,
+        "collision_rate": 0.0798611111111111,
+        "evaluation_transitions": 2304
+      }
+    },
+    {
+      "arm": "demo_rl",
+      "seed": 22,
+      "training": {
+        "episodes": 4000,
+        "transitions": 82533,
+        "training_successes": 3272
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 43,
+        "success_rate": 0.43,
+        "mean_success_steps": 6.6976744186046515,
+        "mean_path_efficiency_successes": 0.9019883217557636,
+        "collision_rate": 0.23295092415551308,
+        "evaluation_transitions": 3138
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 37,
+        "success_rate": 0.37,
+        "mean_success_steps": 6.243243243243243,
+        "mean_path_efficiency_successes": 0.9225868725868726,
+        "collision_rate": 0.1354628808044957,
+        "evaluation_transitions": 3381
+      }
+    },
+    {
+      "arm": "demo_shaped_rl",
+      "seed": 22,
+      "training": {
+        "episodes": 4000,
+        "transitions": 63432,
+        "training_successes": 3665
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 73,
+        "success_rate": 0.73,
+        "mean_success_steps": 6.041095890410959,
+        "mean_path_efficiency_successes": 0.9746847140682757,
+        "collision_rate": 0.003908431044109436,
+        "evaluation_transitions": 1791
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 59,
+        "success_rate": 0.59,
+        "mean_success_steps": 5.9491525423728815,
+        "mean_path_efficiency_successes": 0.9778505392912172,
+        "collision_rate": 0.06205747605164515,
+        "evaluation_transitions": 2401
+      }
+    },
+    {
+      "arm": "untrained",
+      "seed": 33,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 22,
+        "success_rate": 0.22,
+        "mean_success_steps": 28.545454545454547,
+        "mean_path_efficiency_successes": 0.23433345336657707,
+        "collision_rate": 0.28113957597173145,
+        "evaluation_transitions": 4528
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 21,
+        "success_rate": 0.21,
+        "mean_success_steps": 24.61904761904762,
+        "mean_path_efficiency_successes": 0.35096091345331465,
+        "collision_rate": 0.38526975598835905,
+        "evaluation_transitions": 4467
+      }
+    },
+    {
+      "arm": "demonstration_only",
+      "seed": 33,
+      "training": {
+        "episodes": 0,
+        "transitions": 0,
+        "training_successes": 0
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 76,
+        "success_rate": 0.76,
+        "mean_success_steps": 6.4605263157894735,
+        "mean_path_efficiency_successes": 0.9168997862302816,
+        "collision_rate": 0.24600827912477824,
+        "evaluation_transitions": 1691
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 64,
+        "success_rate": 0.64,
+        "mean_success_steps": 8.484375,
+        "mean_path_efficiency_successes": 0.8276772075346375,
+        "collision_rate": 0.2774221084080239,
+        "evaluation_transitions": 2343
+      }
+    },
+    {
+      "arm": "rl",
+      "seed": 33,
+      "training": {
+        "episodes": 4000,
+        "transitions": 89928,
+        "training_successes": 3053
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 47,
+        "success_rate": 0.47,
+        "mean_success_steps": 6.1063829787234045,
+        "mean_path_efficiency_successes": 0.9088268705289981,
+        "collision_rate": 0.035410282601293835,
+        "evaluation_transitions": 2937
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 40,
+        "success_rate": 0.4,
+        "mean_success_steps": 6.25,
+        "mean_path_efficiency_successes": 0.9592372333548804,
+        "collision_rate": 0.09415384615384616,
+        "evaluation_transitions": 3250
+      }
+    },
+    {
+      "arm": "shaped_rl",
+      "seed": 33,
+      "training": {
+        "episodes": 4000,
+        "transitions": 66023,
+        "training_successes": 3610
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 71,
+        "success_rate": 0.71,
+        "mean_success_steps": 6.28169014084507,
+        "mean_path_efficiency_successes": 0.9604275223993534,
+        "collision_rate": 0.02109704641350211,
+        "evaluation_transitions": 1896
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 57,
+        "success_rate": 0.57,
+        "mean_success_steps": 6.2631578947368425,
+        "mean_path_efficiency_successes": 0.9422900686058581,
+        "collision_rate": 0.054248105305145594,
+        "evaluation_transitions": 2507
+      }
+    },
+    {
+      "arm": "demo_rl",
+      "seed": 33,
+      "training": {
+        "episodes": 4000,
+        "transitions": 77079,
+        "training_successes": 3364
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 41,
+        "success_rate": 0.41,
+        "mean_success_steps": 5.7073170731707314,
+        "mean_path_efficiency_successes": 0.9533452996867631,
+        "collision_rate": 0.2346105527638191,
+        "evaluation_transitions": 3184
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 37,
+        "success_rate": 0.37,
+        "mean_success_steps": 6.675675675675675,
+        "mean_path_efficiency_successes": 0.9047496665143724,
+        "collision_rate": 0.21695613776861938,
+        "evaluation_transitions": 3397
+      }
+    },
+    {
+      "arm": "demo_shaped_rl",
+      "seed": 33,
+      "training": {
+        "episodes": 4000,
+        "transitions": 61209,
+        "training_successes": 3673
+      },
+      "test": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 78,
+        "success_rate": 0.78,
+        "mean_success_steps": 5.987179487179487,
+        "mean_path_efficiency_successes": 0.9648989898989899,
+        "collision_rate": 0.03254626675175495,
+        "evaluation_transitions": 1567
+      },
+      "ood": {
+        "tasks": 100,
+        "replayed": 100,
+        "successes": 67,
+        "success_rate": 0.67,
+        "mean_success_steps": 6.074626865671642,
+        "mean_path_efficiency_successes": 0.9756445047489823,
+        "collision_rate": 0.07826932425862908,
+        "evaluation_transitions": 2057
+      }
+    }
+  ]
+}

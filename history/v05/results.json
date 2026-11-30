@@ -1,0 +1,926 @@
+[
+  {
+    "seed": 11,
+    "method": "fixed",
+    "split": "test",
+    "proved": 35,
+    "refuted": 32,
+    "unknown": 33,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.03,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "fixed",
+    "split": "shift",
+    "proved": 21,
+    "refuted": 4,
+    "unknown": 75,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.83,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "structural",
+    "split": "test",
+    "proved": 45,
+    "refuted": 32,
+    "unknown": 23,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.62,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "structural",
+    "split": "shift",
+    "proved": 36,
+    "refuted": 4,
+    "unknown": 60,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.16,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "untrained",
+    "split": "test",
+    "proved": 32,
+    "refuted": 32,
+    "unknown": 36,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.35,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "untrained",
+    "split": "shift",
+    "proved": 13,
+    "refuted": 4,
+    "unknown": 83,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 7.32,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "supervised",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "supervised",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "rl",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "rl",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.21,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "gated",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "gated",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "exhaustive",
+    "split": "test",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.01,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 11,
+    "method": "exhaustive",
+    "split": "shift",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 20.05,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 182
+  },
+  {
+    "seed": 22,
+    "method": "fixed",
+    "split": "test",
+    "proved": 35,
+    "refuted": 32,
+    "unknown": 33,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.03,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "fixed",
+    "split": "shift",
+    "proved": 21,
+    "refuted": 4,
+    "unknown": 75,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.83,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "structural",
+    "split": "test",
+    "proved": 45,
+    "refuted": 32,
+    "unknown": 23,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.62,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "structural",
+    "split": "shift",
+    "proved": 36,
+    "refuted": 4,
+    "unknown": 60,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.16,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "untrained",
+    "split": "test",
+    "proved": 34,
+    "refuted": 32,
+    "unknown": 34,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.36,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "untrained",
+    "split": "shift",
+    "proved": 14,
+    "refuted": 4,
+    "unknown": 82,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 7.26,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "supervised",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "supervised",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "rl",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.57,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "rl",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.22,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "gated",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "gated",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "exhaustive",
+    "split": "test",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.01,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 22,
+    "method": "exhaustive",
+    "split": "shift",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 20.05,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 179
+  },
+  {
+    "seed": 33,
+    "method": "fixed",
+    "split": "test",
+    "proved": 35,
+    "refuted": 32,
+    "unknown": 33,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.03,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "fixed",
+    "split": "shift",
+    "proved": 21,
+    "refuted": 4,
+    "unknown": 75,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.83,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "structural",
+    "split": "test",
+    "proved": 45,
+    "refuted": 32,
+    "unknown": 23,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.62,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "structural",
+    "split": "shift",
+    "proved": 36,
+    "refuted": 4,
+    "unknown": 60,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.16,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "untrained",
+    "split": "test",
+    "proved": 32,
+    "refuted": 32,
+    "unknown": 36,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 4.38,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "untrained",
+    "split": "shift",
+    "proved": 13,
+    "refuted": 4,
+    "unknown": 83,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 7.32,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "supervised",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "supervised",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "rl",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.57,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "rl",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "gated",
+    "split": "test",
+    "proved": 46,
+    "refuted": 32,
+    "unknown": 22,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 3.58,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "gated",
+    "split": "shift",
+    "proved": 33,
+    "refuted": 4,
+    "unknown": 63,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.19,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "exhaustive",
+    "split": "test",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 6.01,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  },
+  {
+    "seed": 33,
+    "method": "exhaustive",
+    "split": "shift",
+    "proved": 50,
+    "refuted": 50,
+    "unknown": 0,
+    "positive": 50,
+    "negative": 50,
+    "mean_steps": 20.05,
+    "validation_baseline": [
+      28,
+      19
+    ],
+    "validation_rl": [
+      28,
+      19
+    ],
+    "promoted": false,
+    "teacher_examples": 277,
+    "rl_training_resolved": 173
+  }
+]

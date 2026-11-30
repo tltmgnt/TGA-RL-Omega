@@ -1,0 +1,25 @@
+name: Reproduce v2.5
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r experiments/v25/requirements.txt
+      - run: python reproduce.py all
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v25-reproduction
+          path: |
+            experiments/v25/run/results.json
+            experiments/v25/run/audit.json
+          if-no-files-found: error
