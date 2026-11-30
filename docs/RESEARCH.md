@@ -35,3 +35,7 @@ Historical reports are preserved for traceability, including negative results. T
 [Executable experiment](../experiments/v26/README.md) · [results](../history/v26/results.json) · [audit](../history/v26/audit.json).
 
 Experimental candidate rejected by the validation gate; v2.5 remains incumbent. The separate v2.6 archive is not part of the v0.1–v2.5 archive manifest. Archive SHA-256: `326ca351b57c1308fd0e95b7eefcc5c7cf9343232a2d35d696e2092795ab8917`.
+
+## v2.7 — Neural mathematical certificate refinement
+
+[Experiment](../experiments/v27/README.md) · [results](../history/v27/results.json) · [audit](../history/v27/audit.json). All learned candidates rejected. Separate archive SHA-256: `4d79c7bcada42375a6ebddf44b834fc50b22e75aaf2fbc9ef5f5b16f8c295329`. The original v0.1–v2.5 archive manifest is unchanged.

@@ -1,0 +1,19 @@
+{
+  "dual_checks": 8307,
+  "exhaustive_assignments": 147456,
+  "exhaustive_bounds": 36,
+  "independent_coordinate_checks": 3648,
+  "monotone_sweeps": 7488,
+  "nodes": 8316,
+  "prior_ids": 372,
+  "promotion": {
+    "fusion4": false,
+    "neural16": false,
+    "neural4": false
+  },
+  "root_refinement_replays": 468,
+  "status": "PASS",
+  "tasks": 57,
+  "test_replays": 810,
+  "validation_replays": 243
+}

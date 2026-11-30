@@ -34,6 +34,21 @@ python audit_v26.py
 
 See [v2.6 results](history/v26/README.md) and [local audit](history/v26/audit.json). The v0.1–v2.5 archive manifest remains unchanged.
 
+## Experimental certificate refinement (v2.7)
+
+[experiments/v27](experiments/v27) adds exact integer dual-coordinate refinement and compares classical, neural and persistent-memory initializers. The learned candidates fail validation promotion; v2.5 remains the default.
+
+```sh
+python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r experiments/v27/requirements.txt
+cd experiments/v27
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m unittest -v test_v27
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python refine.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_v27.py
+```
+
+[Results](history/v27/results.json) · [Audit](history/v27/audit.json).
+
 ## Research history
 
 See [research catalog](docs/RESEARCH.md) and the historical source/report snapshots under history/. The individual original archives contain complete earlier programs, dependency snapshots, checkpoints, datasets, traces and audits. They are not all vendored in this repository. Use the separately distributed archive bundle and [archive manifest](docs/archives.json) to restore those original releases. Do not treat an excerpt under history/ as a standalone runnable release.
