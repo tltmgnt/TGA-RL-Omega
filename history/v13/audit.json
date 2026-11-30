@@ -1,0 +1,13 @@
+{
+  "bootstrap_replicates": 1000,
+  "diagnostic_refits": 3,
+  "earlier_masks_excluded": 2060,
+  "full_bfs_mean_expansions": 24.133333333333333,
+  "full_bfs_resolution": 1.0,
+  "full_bfs_test_maps": 240,
+  "policy_replays": 1680,
+  "quota_checks": 30,
+  "routing_replays": 9720,
+  "successful_routes": 7444,
+  "task_fingerprints": 560
+}

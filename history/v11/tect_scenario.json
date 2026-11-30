@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-30T20:00:00Z",
+  "policy": {
+    "actors": {
+      "author": [
+        "author"
+      ],
+      "validator": [
+        "validator"
+      ],
+      "adversary": [
+        "adversary"
+      ],
+      "reproducer": [
+        "reproducer"
+      ],
+      "reviewer": [
+        "reviewer"
+      ]
+    },
+    "minimum_density": 0.15,
+    "minimum_groups": 1,
+    "epsilon": 0.1,
+    "required_attacks": [
+      "source_poisoning",
+      "contradiction_injection",
+      "assumption_violation"
+    ],
+    "required_validations": [
+      "tga-local-audit-v1"
+    ]
+  },
+  "operations": [
+    {
+      "op": "register",
+      "actor": "author",
+      "data": {
+        "id": "corpus",
+        "statement": "The two supplied synthetic datasets have unique exact fingerprints and training-only demonstrations were rebuilt.",
+        "provenance": [
+          "catalog.json:sha256:2ec37a582083a3254fecfc660f8d511a7bfe005da7610ebdc75bcbcb847c65ed",
+          "corpus.jsonl:sha256:41cc74196d5fc02768963a46dc98fdb59b65103513e7bd8bdd1f13690eca4fb9",
+          "audit.json:sha256:afd4d65265e59ff013e84b4d4ff20f6b2e5969dfd5fe8b5ec94379dab49700f3"
+        ],
+        "confidence": 0.5,
+        "assurance_scope": "Synthetic local software study; no external or deployment authority"
+      }
+    },
+    {
+      "op": "register",
+      "actor": "author",
+      "data": {
+        "id": "evaluation",
+        "statement": "The saved local evaluation trajectories and aggregate counts replayed successfully.",
+        "provenance": [
+          "results.json:sha256:45cebf01426b090a71b977d4b68a496312dc9ca3482d11e732aa22ad6252ee02",
+          "traces.json:sha256:602ddfbd47619359416e1b1733fccab11b83785e5256c6dd43c0f4af0ab0beb4",
+          "audit.json:sha256:afd4d65265e59ff013e84b4d4ff20f6b2e5969dfd5fe8b5ec94379dab49700f3"
+        ],
+        "confidence": 0.5,
+        "assurance_scope": "Synthetic local software study; no external or deployment authority"
+      }
+    },
+    {
+      "op": "register",
+      "actor": "author",
+      "data": {
+        "id": "promotion",
+        "statement": "The declared local validation rule selects the supervised checkpoint for each of the three seeds.",
+        "provenance": [
+          "promotion.json:sha256:448b30aafd9a43f80f91669750b37148838add3bf8d5a8d20ebe516209475968",
+          "audit.json:sha256:afd4d65265e59ff013e84b4d4ff20f6b2e5969dfd5fe8b5ec94379dab49700f3"
+        ],
+        "confidence": 0.5,
+        "assurance_scope": "Synthetic local software study; no external or deployment authority"
+      }
+    },
+    {
+      "op": "register",
+      "actor": "author",
+      "data": {
+        "id": "external",
+        "statement": "Independent reproduction and kernel-checked mathematical interoperability remain to be established.",
+        "provenance": [
+          "audit.json:sha256:afd4d65265e59ff013e84b4d4ff20f6b2e5969dfd5fe8b5ec94379dab49700f3"
+        ],
+        "confidence": 0.5,
+        "assurance_scope": "Synthetic local software study; no external or deployment authority"
+      }
+    },
+    {
+      "op": "relation",
+      "actor": "validator",
+      "data": {
+        "source": "corpus",
+        "target": "evaluation",
+        "relation": "depends_on"
+      }
+    },
+    {
+      "op": "relation",
+      "actor": "validator",
+      "data": {
+        "source": "evaluation",
+        "target": "promotion",
+        "relation": "depends_on"
+      }
+    },
+    {
+      "op": "evidence",
+      "actor": "validator",
+      "data": {
+        "id": "corpus-audit",
+        "claim": "corpus",
+        "claim_version": 1,
+        "kind": "validation",
+        "result": "PASS",
+        "source": "Local TGA v1.1 replay audit",
+        "method": "tga-local-audit-v1",
+        "run_id": "v11-local-replay",
+        "group": "same-local-study",
+        "weight": 1,
+        "quality": 1,
+        "reliability": 1,
+        "independence": 0.5,
+        "observed_at": "2026-11-30T20:00:00Z",
+        "expires_at": "2026-12-30T20:00:00Z",
+        "content_base64": "eyJhdWRpdF9zaGEyNTYiOiJhZmQ0ZDY1MjY1ZTU5ZmYwMTNlODRiNGQ0ZmYyMGY2YjJlNTk2OWRmZDVmZThiNWVjOTQzNzlkYWI0OTcwMGYzIiwiY29ycHVzX3JlYnVpbHQiOnRydWUsInRhc2tzIjo5MDAsInRyYWluaW5nX3Rhc2tzIjozNDAsInVuaXF1ZSI6dHJ1ZX0=",
+        "sha256": "3afded56f91c1873d19ed97db2ca1849472462a1d540e17ec63bd7f36e4ff3d1"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "corpus",
+        "target": "SUPPORTED"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "corpus",
+        "target": "ADVERSARIAL_TEST"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "corpus",
+        "target": "REPRODUCED"
+      }
+    },
+    {
+      "op": "evidence",
+      "actor": "validator",
+      "data": {
+        "id": "evaluation-audit",
+        "claim": "evaluation",
+        "claim_version": 1,
+        "kind": "validation",
+        "result": "PASS",
+        "source": "Local TGA v1.1 replay audit",
+        "method": "tga-local-audit-v1",
+        "run_id": "v11-local-replay",
+        "group": "same-local-study",
+        "weight": 1,
+        "quality": 1,
+        "reliability": 1,
+        "independence": 0.5,
+        "observed_at": "2026-11-30T20:00:00Z",
+        "expires_at": "2026-12-30T20:00:00Z",
+        "content_base64": "eyJjZXJ0aWZpY2F0ZXMiOjU5OTQsIm1ldHJpY3NfcmVwbGF5ZWQiOnRydWUsInJlcGxheXMiOjY3MjAsInJlc3VsdHNfc2hhMjU2IjoiNDVjZWJmMDE0MjZiMDkwYTcxYjk3N2Q0YjY4YTQ5NjMxMmRjOWNhMzQ4MmQxMWU3MzJhYTIyYWQ2MjUyZWUwMiIsInRyYWNlc19zaGEyNTYiOiI2MDJkZGZiZDQ3NjE5MzU5NDE2ZTFiMTczM2ZjY2FiMTFiODM3ODVlNTI1NmM2ZGQ0M2MwZjRhZjBhYjBiZWI0In0=",
+        "sha256": "e913c1d20c616ead7c94a6f9a9d5bffa37a22a30185c704cf9e139f011ef21c5"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "evaluation",
+        "target": "SUPPORTED"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "evaluation",
+        "target": "ADVERSARIAL_TEST"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "evaluation",
+        "target": "REPRODUCED"
+      }
+    },
+    {
+      "op": "evidence",
+      "actor": "validator",
+      "data": {
+        "id": "promotion-audit",
+        "claim": "promotion",
+        "claim_version": 1,
+        "kind": "validation",
+        "result": "PASS",
+        "source": "Local TGA v1.1 replay audit",
+        "method": "tga-local-audit-v1",
+        "run_id": "v11-local-replay",
+        "group": "same-local-study",
+        "weight": 1,
+        "quality": 1,
+        "reliability": 1,
+        "independence": 0.5,
+        "observed_at": "2026-11-30T20:00:00Z",
+        "expires_at": "2026-12-30T20:00:00Z",
+        "content_base64": "eyJjaGVja3BvaW50X3NoYTI1NiI6eyJiY18xMS5ucHoiOiI5ZTNhYWViY2YxODU2M2JlZWM0NjhjMzlkMmEyNTBkMDliMGQ0N2E2ZWQ4OTc0NjE0NDUwZmRlNjAyNWEzMmFhIiwiYmNfMjIubnB6IjoiOTljZWE5YTdkNjhmYTBkOTk5MDA4MzlhMGE2M2YxYzg0NDU0MzY1YWU0NDEzZmIzOGJlNzU3MmEzMjI3OTBmOSIsImJjXzMzLm5weiI6ImY4MjdmNDc5ZDJiM2Y1OWQ2NTYxNzQ5Y2UzZmM2MGU1Y2M4MWMwYjRiODRkOGFlNDllYmU4MWQ3MjI5OTcwZmMiLCJiY19ybF8xMS5ucHoiOiI1ZGY5MmNmNzY5OTgwODA5YjM2ZmFhNjI2OWMxZWE4MWIxMTRhY2U0YTUxMDUyN2IwYjU5OGZhMDY4YTBlNzZkIiwiYmNfcmxfMjIubnB6IjoiMDc5MmY5MzJkOWUxNjc1YjYyNmQ2MjJiZWE2YjU5NjJjODk2N2UyNzMwMzBiMmVmZTk0ZjI5OWQ2OThiODhlNCIsImJjX3JsXzMzLm5weiI6IjA4ZWZmOTBhMWY0MTk5MmJlZTcwMjA4YzhiZjMwMWYxMGZiOTQyMGRiYTQ0MjA4ZGJiZWUzNTI0NjdmZTYwMzYifSwiZGVjaXNpb25zIjp7IjExIjp7ImFjY2VwdGVkIjpmYWxzZSwiY2hlY2tzIjp7ImdyaWQiOnsiYmNfYWN0aW9ucyI6NDUzLCJiY19yZXNvbHZlZCI6NTksIm5vbnJlZ3Jlc3Npb24iOnRydWUsInJsX2FjdGlvbnMiOjQ1MywicmxfcmVzb2x2ZWQiOjU5LCJzdHJpY3RfZ2FpbiI6ZmFsc2V9LCJob3JuIjp7ImJjX2FjdGlvbnMiOjY2MSwiYmNfcmVzb2x2ZWQiOjYwLCJub25yZWdyZXNzaW9uIjp0cnVlLCJybF9hY3Rpb25zIjo2NjEsInJsX3Jlc29sdmVkIjo2MCwic3RyaWN0X2dhaW4iOmZhbHNlfX0sInNlbGVjdGVkIjoic2hhcmVkX2JjIn0sIjIyIjp7ImFjY2VwdGVkIjpmYWxzZSwiY2hlY2tzIjp7ImdyaWQiOnsiYmNfYWN0aW9ucyI6NDM3LCJiY19yZXNvbHZlZCI6NTksIm5vbnJlZ3Jlc3Npb24iOnRydWUsInJsX2FjdGlvbnMiOjQzNywicmxfcmVzb2x2ZWQiOjU5LCJzdHJpY3RfZ2FpbiI6ZmFsc2V9LCJob3JuIjp7ImJjX2FjdGlvbnMiOjY2MSwiYmNfcmVzb2x2ZWQiOjYwLCJub25yZWdyZXNzaW9uIjp0cnVlLCJybF9hY3Rpb25zIjo2NjEsInJsX3Jlc29sdmVkIjo2MCwic3RyaWN0X2dhaW4iOmZhbHNlfX0sInNlbGVjdGVkIjoic2hhcmVkX2JjIn0sIjMzIjp7ImFjY2VwdGVkIjpmYWxzZSwiY2hlY2tzIjp7ImdyaWQiOnsiYmNfYWN0aW9ucyI6NDgzLCJiY19yZXNvbHZlZCI6NTgsIm5vbnJlZ3Jlc3Npb24iOnRydWUsInJsX2FjdGlvbnMiOjQ4MywicmxfcmVzb2x2ZWQiOjU4LCJzdHJpY3RfZ2FpbiI6ZmFsc2V9LCJob3JuIjp7ImJjX2FjdGlvbnMiOjY2MSwiYmNfcmVzb2x2ZWQiOjYwLCJub25yZWdyZXNzaW9uIjp0cnVlLCJybF9hY3Rpb25zIjo2NjEsInJsX3Jlc29sdmVkIjo2MCwic3RyaWN0X2dhaW4iOmZhbHNlfX0sInNlbGVjdGVkIjoic2hhcmVkX2JjIn19LCJzY29wZSI6InZhbGlkYXRpb24gb25seSwgbG9jYWwgcG9saWN5IiwidmFsaWRhdGlvbl90YXNrc19kaWdlc3QiOiI4YjNmNmY4ZWE2NzgwZTkyNTBiODFlYTE4NDdiMDI2MmY0MzU3MjE0NDlkZjU0NjVmZGM4YjBmNTliNjZkZTE3IiwidmVyc2lvbiI6InRnYS1sb2NhbC1wcm9tb3Rpb24vdjEifQ==",
+        "sha256": "77348a4fafef3228eb20cea5ee68e950f5062261f5770765434c5257eb1195ea"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "promotion",
+        "target": "SUPPORTED"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "promotion",
+        "target": "ADVERSARIAL_TEST"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "promotion",
+        "target": "REPRODUCED"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "external",
+        "target": "UNVERIFIED"
+      }
+    },
+    {
+      "op": "transition",
+      "actor": "validator",
+      "data": {
+        "claim": "external",
+        "target": "SUPPORTED"
+      }
+    }
+  ]
+}

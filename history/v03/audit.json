@@ -1,0 +1,909 @@
+{
+  "status": "PASS",
+  "unique_maps": 440,
+  "fresh_heldout_maps": 260,
+  "replayed_trajectories": 7800,
+  "bfs_shortest_paths_verified": 780,
+  "groups": {
+    "11/random_masked/validation": {
+      "tasks": 60,
+      "wins": 2,
+      "steps": 2919,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 58,
+      "efficiency_sum": 2.0
+    },
+    "11/pretrained_raw/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 628,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 54.0
+    },
+    "11/pretrained_masked/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 628,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 54.0
+    },
+    "11/pretrained_memory/validation": {
+      "tasks": 60,
+      "wins": 57,
+      "steps": 516,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 3,
+      "efficiency_sum": 56.46666666666667
+    },
+    "11/learned_search/validation": {
+      "tasks": 60,
+      "wins": 57,
+      "steps": 578,
+      "collisions": 0,
+      "expanded": 757,
+      "search_found": 33,
+      "repeated_state_failures": 3,
+      "efficiency_sum": 52.83887134371005
+    },
+    "11/manhattan_search/validation": {
+      "tasks": 60,
+      "wins": 57,
+      "steps": 529,
+      "collisions": 0,
+      "expanded": 687,
+      "search_found": 43,
+      "repeated_state_failures": 3,
+      "efficiency_sum": 55.893181818181816
+    },
+    "11/rl_masked/validation": {
+      "tasks": 60,
+      "wins": 52,
+      "steps": 717,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 8,
+      "efficiency_sum": 51.77777777777778
+    },
+    "11/shaped_rl_masked/validation": {
+      "tasks": 60,
+      "wins": 51,
+      "steps": 761,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 9,
+      "efficiency_sum": 50.44444444444444
+    },
+    "11/shaped_retention_masked/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 630,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 53.8
+    },
+    "11/bfs/validation": {
+      "tasks": 60,
+      "wins": 60,
+      "steps": 400,
+      "collisions": 0,
+      "expanded": 1681,
+      "search_found": 60,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 60.0
+    },
+    "11/random_masked/test": {
+      "tasks": 100,
+      "wins": 9,
+      "steps": 4603,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 91,
+      "efficiency_sum": 9.0
+    },
+    "11/pretrained_raw/test": {
+      "tasks": 100,
+      "wins": 94,
+      "steps": 861,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 93.75
+    },
+    "11/pretrained_masked/test": {
+      "tasks": 100,
+      "wins": 94,
+      "steps": 861,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 93.75
+    },
+    "11/pretrained_memory/test": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 701,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 97.55
+    },
+    "11/learned_search/test": {
+      "tasks": 100,
+      "wins": 96,
+      "steps": 856,
+      "collisions": 0,
+      "expanded": 1204,
+      "search_found": 65,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 90.3414835164835
+    },
+    "11/manhattan_search/test": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 700,
+      "collisions": 0,
+      "expanded": 1141,
+      "search_found": 81,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 97.8
+    },
+    "11/rl_masked/test": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1084,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 88.16666666666667
+    },
+    "11/shaped_rl_masked/test": {
+      "tasks": 100,
+      "wins": 90,
+      "steps": 1032,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 89.55
+    },
+    "11/shaped_retention_masked/test": {
+      "tasks": 100,
+      "wins": 93,
+      "steps": 907,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 7,
+      "efficiency_sum": 92.3
+    },
+    "11/bfs/test": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 618,
+      "collisions": 0,
+      "expanded": 2631,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    },
+    "11/random_masked/ood": {
+      "tasks": 100,
+      "wins": 8,
+      "steps": 4651,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 92,
+      "efficiency_sum": 7.75
+    },
+    "11/pretrained_raw/ood": {
+      "tasks": 100,
+      "wins": 90,
+      "steps": 1100,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 90.0
+    },
+    "11/pretrained_masked/ood": {
+      "tasks": 100,
+      "wins": 90,
+      "steps": 1100,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 90.0
+    },
+    "11/pretrained_memory/ood": {
+      "tasks": 100,
+      "wins": 96,
+      "steps": 886,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 94.84444444444445
+    },
+    "11/learned_search/ood": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 833,
+      "collisions": 0,
+      "expanded": 1277,
+      "search_found": 64,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 94.81497163826886
+    },
+    "11/manhattan_search/ood": {
+      "tasks": 100,
+      "wins": 99,
+      "steps": 743,
+      "collisions": 0,
+      "expanded": 1121,
+      "search_found": 82,
+      "repeated_state_failures": 1,
+      "efficiency_sum": 99.0
+    },
+    "11/rl_masked/ood": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1147,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 88.11428571428571
+    },
+    "11/shaped_rl_masked/ood": {
+      "tasks": 100,
+      "wins": 81,
+      "steps": 1482,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 19,
+      "efficiency_sum": 80.81818181818181
+    },
+    "11/shaped_retention_masked/ood": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1149,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 88.31428571428572
+    },
+    "11/bfs/ood": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 705,
+      "collisions": 0,
+      "expanded": 2179,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    },
+    "22/random_masked/validation": {
+      "tasks": 60,
+      "wins": 0,
+      "steps": 3000,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 60
+    },
+    "22/pretrained_raw/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 630,
+      "collisions": 48,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 53.8
+    },
+    "22/pretrained_masked/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 630,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 53.8
+    },
+    "22/pretrained_memory/validation": {
+      "tasks": 60,
+      "wins": 58,
+      "steps": 490,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 56.88039215686275
+    },
+    "22/learned_search/validation": {
+      "tasks": 60,
+      "wins": 56,
+      "steps": 637,
+      "collisions": 0,
+      "expanded": 744,
+      "search_found": 34,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 51.731601731601735
+    },
+    "22/manhattan_search/validation": {
+      "tasks": 60,
+      "wins": 58,
+      "steps": 510,
+      "collisions": 0,
+      "expanded": 687,
+      "search_found": 43,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 56.24802052785924
+    },
+    "22/rl_masked/validation": {
+      "tasks": 60,
+      "wins": 53,
+      "steps": 670,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 7,
+      "efficiency_sum": 53.0
+    },
+    "22/shaped_rl_masked/validation": {
+      "tasks": 60,
+      "wins": 50,
+      "steps": 800,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 49.75
+    },
+    "22/shaped_retention_masked/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 628,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 54.0
+    },
+    "22/bfs/validation": {
+      "tasks": 60,
+      "wins": 60,
+      "steps": 400,
+      "collisions": 0,
+      "expanded": 1681,
+      "search_found": 60,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 60.0
+    },
+    "22/random_masked/test": {
+      "tasks": 100,
+      "wins": 7,
+      "steps": 4689,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 93,
+      "efficiency_sum": 6.514285714285714
+    },
+    "22/pretrained_raw/test": {
+      "tasks": 100,
+      "wins": 95,
+      "steps": 823,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 5,
+      "efficiency_sum": 94.32539682539682
+    },
+    "22/pretrained_masked/test": {
+      "tasks": 100,
+      "wins": 95,
+      "steps": 823,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 5,
+      "efficiency_sum": 94.32539682539682
+    },
+    "22/pretrained_memory/test": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 707,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 97.07539682539682
+    },
+    "22/learned_search/test": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 740,
+      "collisions": 0,
+      "expanded": 1182,
+      "search_found": 72,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 95.09065656565657
+    },
+    "22/manhattan_search/test": {
+      "tasks": 100,
+      "wins": 99,
+      "steps": 670,
+      "collisions": 0,
+      "expanded": 1141,
+      "search_found": 81,
+      "repeated_state_failures": 1,
+      "efficiency_sum": 98.39999999999999
+    },
+    "22/rl_masked/test": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1081,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 88.71428571428572
+    },
+    "22/shaped_rl_masked/test": {
+      "tasks": 100,
+      "wins": 85,
+      "steps": 1257,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 15,
+      "efficiency_sum": 84.53246753246754
+    },
+    "22/shaped_retention_masked/test": {
+      "tasks": 100,
+      "wins": 94,
+      "steps": 863,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 93.49206349206348
+    },
+    "22/bfs/test": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 618,
+      "collisions": 0,
+      "expanded": 2631,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    },
+    "22/random_masked/ood": {
+      "tasks": 100,
+      "wins": 4,
+      "steps": 4821,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 96,
+      "efficiency_sum": 4.0
+    },
+    "22/pretrained_raw/ood": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1140,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 89.0
+    },
+    "22/pretrained_masked/ood": {
+      "tasks": 100,
+      "wins": 89,
+      "steps": 1140,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 11,
+      "efficiency_sum": 89.0
+    },
+    "22/pretrained_memory/ood": {
+      "tasks": 100,
+      "wins": 96,
+      "steps": 888,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 94.72679738562091
+    },
+    "22/learned_search/ood": {
+      "tasks": 100,
+      "wins": 93,
+      "steps": 1035,
+      "collisions": 0,
+      "expanded": 1248,
+      "search_found": 64,
+      "repeated_state_failures": 7,
+      "efficiency_sum": 89.85427176023153
+    },
+    "22/manhattan_search/ood": {
+      "tasks": 100,
+      "wins": 99,
+      "steps": 743,
+      "collisions": 0,
+      "expanded": 1121,
+      "search_found": 82,
+      "repeated_state_failures": 1,
+      "efficiency_sum": 99.0
+    },
+    "22/rl_masked/ood": {
+      "tasks": 100,
+      "wins": 87,
+      "steps": 1230,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 13,
+      "efficiency_sum": 86.6
+    },
+    "22/shaped_rl_masked/ood": {
+      "tasks": 100,
+      "wins": 88,
+      "steps": 1198,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 12,
+      "efficiency_sum": 87.39999999999999
+    },
+    "22/shaped_retention_masked/ood": {
+      "tasks": 100,
+      "wins": 87,
+      "steps": 1223,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 13,
+      "efficiency_sum": 87.0
+    },
+    "22/bfs/ood": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 705,
+      "collisions": 0,
+      "expanded": 2179,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    },
+    "33/random_masked/validation": {
+      "tasks": 60,
+      "wins": 5,
+      "steps": 2776,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 55,
+      "efficiency_sum": 5.0
+    },
+    "33/pretrained_raw/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 630,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 53.8
+    },
+    "33/pretrained_masked/validation": {
+      "tasks": 60,
+      "wins": 54,
+      "steps": 630,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 53.8
+    },
+    "33/pretrained_memory/validation": {
+      "tasks": 60,
+      "wins": 56,
+      "steps": 553,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 55.53333333333333
+    },
+    "33/learned_search/validation": {
+      "tasks": 60,
+      "wins": 58,
+      "steps": 538,
+      "collisions": 0,
+      "expanded": 763,
+      "search_found": 32,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 53.17917637917636
+    },
+    "33/manhattan_search/validation": {
+      "tasks": 60,
+      "wins": 57,
+      "steps": 529,
+      "collisions": 0,
+      "expanded": 687,
+      "search_found": 43,
+      "repeated_state_failures": 3,
+      "efficiency_sum": 55.893181818181816
+    },
+    "33/rl_masked/validation": {
+      "tasks": 60,
+      "wins": 53,
+      "steps": 677,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 7,
+      "efficiency_sum": 52.46666666666666
+    },
+    "33/shaped_rl_masked/validation": {
+      "tasks": 60,
+      "wins": 51,
+      "steps": 767,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 9,
+      "efficiency_sum": 50.15873015873016
+    },
+    "33/shaped_retention_masked/validation": {
+      "tasks": 60,
+      "wins": 53,
+      "steps": 672,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 7,
+      "efficiency_sum": 52.8
+    },
+    "33/bfs/validation": {
+      "tasks": 60,
+      "wins": 60,
+      "steps": 400,
+      "collisions": 0,
+      "expanded": 1681,
+      "search_found": 60,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 60.0
+    },
+    "33/random_masked/test": {
+      "tasks": 100,
+      "wins": 3,
+      "steps": 4864,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 97,
+      "efficiency_sum": 3.0
+    },
+    "33/pretrained_raw/test": {
+      "tasks": 100,
+      "wins": 96,
+      "steps": 787,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 95.41111111111111
+    },
+    "33/pretrained_masked/test": {
+      "tasks": 100,
+      "wins": 96,
+      "steps": 787,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 4,
+      "efficiency_sum": 95.41111111111111
+    },
+    "33/pretrained_memory/test": {
+      "tasks": 100,
+      "wins": 98,
+      "steps": 709,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 2,
+      "efficiency_sum": 96.87777777777778
+    },
+    "33/learned_search/test": {
+      "tasks": 100,
+      "wins": 97,
+      "steps": 798,
+      "collisions": 0,
+      "expanded": 1223,
+      "search_found": 59,
+      "repeated_state_failures": 3,
+      "efficiency_sum": 92.10820323467382
+    },
+    "33/manhattan_search/test": {
+      "tasks": 100,
+      "wins": 99,
+      "steps": 662,
+      "collisions": 0,
+      "expanded": 1141,
+      "search_found": 81,
+      "repeated_state_failures": 1,
+      "efficiency_sum": 98.8
+    },
+    "33/rl_masked/test": {
+      "tasks": 100,
+      "wins": 90,
+      "steps": 1051,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 88.40555555555555
+    },
+    "33/shaped_rl_masked/test": {
+      "tasks": 100,
+      "wins": 90,
+      "steps": 1038,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 10,
+      "efficiency_sum": 88.68333333333334
+    },
+    "33/shaped_retention_masked/test": {
+      "tasks": 100,
+      "wins": 92,
+      "steps": 950,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 8,
+      "efficiency_sum": 91.41111111111111
+    },
+    "33/bfs/test": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 618,
+      "collisions": 0,
+      "expanded": 2631,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    },
+    "33/random_masked/ood": {
+      "tasks": 100,
+      "wins": 6,
+      "steps": 4733,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 94,
+      "efficiency_sum": 6.0
+    },
+    "33/pretrained_raw/ood": {
+      "tasks": 100,
+      "wins": 85,
+      "steps": 1308,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 15,
+      "efficiency_sum": 85.0
+    },
+    "33/pretrained_masked/ood": {
+      "tasks": 100,
+      "wins": 85,
+      "steps": 1308,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 15,
+      "efficiency_sum": 85.0
+    },
+    "33/pretrained_memory/ood": {
+      "tasks": 100,
+      "wins": 94,
+      "steps": 980,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 6,
+      "efficiency_sum": 91.90906234288587
+    },
+    "33/learned_search/ood": {
+      "tasks": 100,
+      "wins": 95,
+      "steps": 950,
+      "collisions": 0,
+      "expanded": 1253,
+      "search_found": 65,
+      "repeated_state_failures": 5,
+      "efficiency_sum": 92.39708543090897
+    },
+    "33/manhattan_search/ood": {
+      "tasks": 100,
+      "wins": 99,
+      "steps": 743,
+      "collisions": 0,
+      "expanded": 1121,
+      "search_found": 82,
+      "repeated_state_failures": 1,
+      "efficiency_sum": 99.0
+    },
+    "33/rl_masked/ood": {
+      "tasks": 100,
+      "wins": 82,
+      "steps": 1456,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 18,
+      "efficiency_sum": 81.46428571428572
+    },
+    "33/shaped_rl_masked/ood": {
+      "tasks": 100,
+      "wins": 85,
+      "steps": 1310,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 15,
+      "efficiency_sum": 84.52777777777777
+    },
+    "33/shaped_retention_masked/ood": {
+      "tasks": 100,
+      "wins": 84,
+      "steps": 1355,
+      "collisions": 0,
+      "expanded": 0,
+      "search_found": 0,
+      "repeated_state_failures": 16,
+      "efficiency_sum": 84.0
+    },
+    "33/bfs/ood": {
+      "tasks": 100,
+      "wins": 100,
+      "steps": 705,
+      "collisions": 0,
+      "expanded": 2179,
+      "search_found": 100,
+      "repeated_state_failures": 0,
+      "efficiency_sum": 100.0
+    }
+  },
+  "limits": "Checks replay, dataset identity, expansion count declarations and aggregate arithmetic; does not replay model inference or reconstruct search expansion histories."
+}

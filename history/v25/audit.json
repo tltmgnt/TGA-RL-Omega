@@ -1,0 +1,16 @@
+{
+  "aggregate_records": 18,
+  "dual_checks": 7466,
+  "exhaustive_assignments": 147456,
+  "exhaustive_bound_checks": 36,
+  "nodes": 5298,
+  "revocation_fallback": true,
+  "status": "PASS",
+  "stored_witnesses": 12,
+  "tamper_rejected": true,
+  "tasks": 72,
+  "test_replays": 288,
+  "validation_frontiers": 48,
+  "prior_task_ids": 243,
+  "prior_overlap": 0
+}

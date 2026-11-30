@@ -1,0 +1,11 @@
+{
+  "unique_maps": 560,
+  "prior_unique_maps_excluded": 900,
+  "replayed_trajectories": 4800,
+  "inference_replayed_trajectories": 4800,
+  "independently_computed_distances": 560,
+  "gate_decisions_replayed": 9,
+  "status": "PASS",
+  "boundary": "same-author local software replay, not independent scientific replication",
+  "summary_aggregation_checked": true
+}

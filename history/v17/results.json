@@ -1,0 +1,2283 @@
+{
+  "summary": {
+    "free": {
+      "adaptive": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 8.066666666666666,
+          "residual": 0.07906321994960308,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.85,
+          "depth": 8.266666666666667,
+          "residual": 0.07931712726131082,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.25,
+          "depth": 8.8,
+          "residual": 0.09607786447741092,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.09166666666666666,
+          "depth": 9.4,
+          "residual": 0.09374138864999017,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5333333333333333,
+          "depth": 8.633333333333333,
+          "residual": 0.08704990008457875,
+          "expansions": 0.0
+        }
+      },
+      "adaptive_combined": {
+        "random32": {
+          "success": 1.0,
+          "depth": 8.066666666666666,
+          "residual": 0.07906321994960308,
+          "expansions": 6.858333333333333
+        },
+        "random64": {
+          "success": 1.0,
+          "depth": 8.266666666666667,
+          "residual": 0.07931712726131082,
+          "expansions": 11.941666666666666
+        },
+        "modular64": {
+          "success": 0.8,
+          "depth": 8.8,
+          "residual": 0.09607786447741092,
+          "expansions": 17.491666666666667
+        },
+        "chain96": {
+          "success": 0.725,
+          "depth": 9.4,
+          "residual": 0.09374138864999017,
+          "expansions": 19.633333333333333
+        },
+        "all": {
+          "success": 0.88125,
+          "depth": 8.633333333333333,
+          "residual": 0.08704990008457875,
+          "expansions": 13.98125
+        }
+      },
+      "exact_bfs": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        }
+      },
+      "fixed16": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 16.0,
+          "residual": 0.009319391330548873,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.85,
+          "depth": 16.0,
+          "residual": 0.006891136688257878,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.25,
+          "depth": 16.0,
+          "residual": 0.012432475795503706,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.1,
+          "depth": 16.0,
+          "residual": 0.01662755316744248,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5354166666666667,
+          "depth": 16.0,
+          "residual": 0.011317639245438235,
+          "expansions": 0.0
+        }
+      },
+      "fixed32": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 32.0,
+          "residual": 0.0007270066067576409,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.8583333333333333,
+          "depth": 32.0,
+          "residual": 0.00038841088147213064,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.25,
+          "depth": 32.0,
+          "residual": 0.0013719049359982212,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.1,
+          "depth": 32.0,
+          "residual": 0.0010485842649359256,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5375,
+          "depth": 32.0,
+          "residual": 0.0008839766722909796,
+          "expansions": 0.0
+        }
+      },
+      "fixed4": {
+        "random32": {
+          "success": 0.8833333333333333,
+          "depth": 4.0,
+          "residual": 0.4215326443314552,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.775,
+          "depth": 4.0,
+          "residual": 0.42373303522666295,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.14166666666666666,
+          "depth": 4.0,
+          "residual": 0.4455083665748437,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.05,
+          "depth": 4.0,
+          "residual": 0.43909965008497237,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.4625,
+          "depth": 4.0,
+          "residual": 0.43246842405448355,
+          "expansions": 0.0
+        }
+      },
+      "fixed64": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 64.0,
+          "residual": 0.00014382523174087206,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.8583333333333333,
+          "depth": 64.0,
+          "residual": 5.385609498868386e-06,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.25,
+          "depth": 64.0,
+          "residual": 3.0133353235820928e-05,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.1,
+          "depth": 64.0,
+          "residual": 3.057249511281649e-05,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5375,
+          "depth": 64.0,
+          "residual": 5.247917239709447e-05,
+          "expansions": 0.0
+        }
+      },
+      "fixed8": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 8.0,
+          "residual": 0.08075271531318624,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.8583333333333333,
+          "depth": 8.0,
+          "residual": 0.08268647417426109,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.25,
+          "depth": 8.0,
+          "residual": 0.11410755241910617,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.09166666666666666,
+          "depth": 8.0,
+          "residual": 0.1288554512274762,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5354166666666667,
+          "depth": 8.0,
+          "residual": 0.10160054828350742,
+          "expansions": 0.0
+        }
+      },
+      "landmark": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 11.95
+        },
+        "random64": {
+          "success": 0.875,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.025
+        },
+        "modular64": {
+          "success": 0.75,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 19.125
+        },
+        "chain96": {
+          "success": 0.7,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.975
+        },
+        "all": {
+          "success": 0.83125,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 18.01875
+        }
+      },
+      "zero": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 21.85
+        },
+        "random64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.4
+        },
+        "modular64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.525
+        },
+        "chain96": {
+          "success": 0.2,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 30.075
+        },
+        "all": {
+          "success": 0.45,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 27.2125
+        }
+      }
+    },
+    "consistency": {
+      "adaptive": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 13.866666666666667,
+          "residual": 0.04809042125319441,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.8833333333333333,
+          "depth": 15.466666666666667,
+          "residual": 0.042640792205929756,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.275,
+          "depth": 16.0,
+          "residual": 0.06533346039553484,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.1,
+          "depth": 16.066666666666666,
+          "residual": 0.07811369240904847,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.55,
+          "depth": 15.35,
+          "residual": 0.05854459156592687,
+          "expansions": 0.0
+        }
+      },
+      "adaptive_combined": {
+        "random32": {
+          "success": 1.0,
+          "depth": 13.866666666666667,
+          "residual": 0.04809042125319441,
+          "expansions": 7.791666666666667
+        },
+        "random64": {
+          "success": 0.9666666666666667,
+          "depth": 15.466666666666667,
+          "residual": 0.042640792205929756,
+          "expansions": 13.783333333333333
+        },
+        "modular64": {
+          "success": 0.8,
+          "depth": 16.0,
+          "residual": 0.06533346039553484,
+          "expansions": 17.733333333333334
+        },
+        "chain96": {
+          "success": 0.7166666666666667,
+          "depth": 16.066666666666666,
+          "residual": 0.07811369240904847,
+          "expansions": 19.775
+        },
+        "all": {
+          "success": 0.8708333333333333,
+          "depth": 15.35,
+          "residual": 0.05854459156592687,
+          "expansions": 14.770833333333334
+        }
+      },
+      "exact_bfs": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        }
+      },
+      "fixed16": {
+        "random32": {
+          "success": 0.8416666666666667,
+          "depth": 16.0,
+          "residual": 0.05323579527903348,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.775,
+          "depth": 16.0,
+          "residual": 0.08224416512918348,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.30833333333333335,
+          "depth": 16.0,
+          "residual": 0.08986343529152994,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.13333333333333333,
+          "depth": 16.0,
+          "residual": 0.09139910768717527,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5145833333333333,
+          "depth": 16.0,
+          "residual": 0.07918562584673054,
+          "expansions": 0.0
+        }
+      },
+      "fixed32": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 32.0,
+          "residual": 0.0007517198197698841,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.9166666666666666,
+          "depth": 32.0,
+          "residual": 0.0011731386873483037,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.2916666666666667,
+          "depth": 32.0,
+          "residual": 0.0019321842342227076,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.14166666666666666,
+          "depth": 32.0,
+          "residual": 0.005431353231930795,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5729166666666666,
+          "depth": 32.0,
+          "residual": 0.0023220989933179226,
+          "expansions": 0.0
+        }
+      },
+      "fixed4": {
+        "random32": {
+          "success": 0.8916666666666667,
+          "depth": 4.0,
+          "residual": 0.437479268014431,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.8166666666666667,
+          "depth": 4.0,
+          "residual": 0.4300773274153471,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.14166666666666666,
+          "depth": 4.0,
+          "residual": 0.4660679546495279,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.05,
+          "depth": 4.0,
+          "residual": 0.4678813730676969,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.475,
+          "depth": 4.0,
+          "residual": 0.4503764807867507,
+          "expansions": 0.0
+        }
+      },
+      "fixed64": {
+        "random32": {
+          "success": 0.9416666666666667,
+          "depth": 64.0,
+          "residual": 4.368896285692851e-06,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.9333333333333333,
+          "depth": 64.0,
+          "residual": 2.69662511224548e-06,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.3,
+          "depth": 64.0,
+          "residual": 8.896668441593647e-06,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.14166666666666666,
+          "depth": 64.0,
+          "residual": 2.7313494744400183e-05,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5791666666666667,
+          "depth": 64.0,
+          "residual": 1.081892114598304e-05,
+          "expansions": 0.0
+        }
+      },
+      "fixed8": {
+        "random32": {
+          "success": 0.9666666666666667,
+          "depth": 8.0,
+          "residual": 0.1384643893999358,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.9416666666666667,
+          "depth": 8.0,
+          "residual": 0.13354492764919995,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.325,
+          "depth": 8.0,
+          "residual": 0.16091032562156518,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.11666666666666667,
+          "depth": 8.0,
+          "residual": 0.18435998285810154,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.5875,
+          "depth": 8.0,
+          "residual": 0.1543199063822006,
+          "expansions": 0.0
+        }
+      },
+      "landmark": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 11.95
+        },
+        "random64": {
+          "success": 0.875,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.025
+        },
+        "modular64": {
+          "success": 0.75,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 19.125
+        },
+        "chain96": {
+          "success": 0.7,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.975
+        },
+        "all": {
+          "success": 0.83125,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 18.01875
+        }
+      },
+      "zero": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 21.85
+        },
+        "random64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.4
+        },
+        "modular64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.525
+        },
+        "chain96": {
+          "success": 0.2,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 30.075
+        },
+        "all": {
+          "success": 0.45,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 27.2125
+        }
+      }
+    },
+    "contractive": {
+      "adaptive": {
+        "random32": {
+          "success": 0.6833333333333333,
+          "depth": 6.3,
+          "residual": 0.012232258739337946,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.3416666666666667,
+          "depth": 6.533333333333333,
+          "residual": 0.012154083869730433,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 6.266666666666667,
+          "residual": 0.0125996927691934,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.016666666666666666,
+          "depth": 6.4,
+          "residual": 0.01191137187803785,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.2791666666666667,
+          "depth": 6.375,
+          "residual": 0.012224351814074908,
+          "expansions": 0.0
+        }
+      },
+      "adaptive_combined": {
+        "random32": {
+          "success": 1.0,
+          "depth": 6.3,
+          "residual": 0.012232258739337946,
+          "expansions": 7.283333333333333
+        },
+        "random64": {
+          "success": 1.0,
+          "depth": 6.533333333333333,
+          "residual": 0.012154083869730433,
+          "expansions": 13.325
+        },
+        "modular64": {
+          "success": 0.8,
+          "depth": 6.266666666666667,
+          "residual": 0.0125996927691934,
+          "expansions": 17.65
+        },
+        "chain96": {
+          "success": 0.725,
+          "depth": 6.4,
+          "residual": 0.01191137187803785,
+          "expansions": 19.608333333333334
+        },
+        "all": {
+          "success": 0.88125,
+          "depth": 6.375,
+          "residual": 0.012224351814074908,
+          "expansions": 14.466666666666667
+        }
+      },
+      "exact_bfs": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 0.0
+        }
+      },
+      "fixed16": {
+        "random32": {
+          "success": 0.6833333333333333,
+          "depth": 16.0,
+          "residual": 6.843618418012435e-05,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.375,
+          "depth": 16.0,
+          "residual": 7.975669480705012e-05,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 16.0,
+          "residual": 0.00012390945533600947,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.016666666666666666,
+          "depth": 16.0,
+          "residual": 0.0001422975561581552,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.2875,
+          "depth": 16.0,
+          "residual": 0.00010359997262033478,
+          "expansions": 0.0
+        }
+      },
+      "fixed32": {
+        "random32": {
+          "success": 0.6833333333333333,
+          "depth": 32.0,
+          "residual": 1.2658225993315378e-07,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.375,
+          "depth": 32.0,
+          "residual": 1.434236764907837e-07,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 32.0,
+          "residual": 3.6883478363355003e-07,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.016666666666666666,
+          "depth": 32.0,
+          "residual": 4.384317435324192e-07,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.2875,
+          "depth": 32.0,
+          "residual": 2.693181158974767e-07,
+          "expansions": 0.0
+        }
+      },
+      "fixed4": {
+        "random32": {
+          "success": 0.65,
+          "depth": 4.0,
+          "residual": 0.02824423319349686,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.30833333333333335,
+          "depth": 4.0,
+          "residual": 0.03086255310724179,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 4.0,
+          "residual": 0.02774171414785087,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.025,
+          "depth": 4.0,
+          "residual": 0.027414165313045184,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.26458333333333334,
+          "depth": 4.0,
+          "residual": 0.028565666440408678,
+          "expansions": 0.0
+        }
+      },
+      "fixed64": {
+        "random32": {
+          "success": 0.6833333333333333,
+          "depth": 64.0,
+          "residual": 2.7380883693695067e-08,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.375,
+          "depth": 64.0,
+          "residual": 3.8929283618927e-08,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 64.0,
+          "residual": 3.54213019212087e-08,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.016666666666666666,
+          "depth": 64.0,
+          "residual": 4.402051369349162e-08,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.2875,
+          "depth": 64.0,
+          "residual": 3.64379957318306e-08,
+          "expansions": 0.0
+        }
+      },
+      "fixed8": {
+        "random32": {
+          "success": 0.6833333333333333,
+          "depth": 8.0,
+          "residual": 0.003052913869032636,
+          "expansions": 0.0
+        },
+        "random64": {
+          "success": 0.35833333333333334,
+          "depth": 8.0,
+          "residual": 0.0032779747154563664,
+          "expansions": 0.0
+        },
+        "modular64": {
+          "success": 0.075,
+          "depth": 8.0,
+          "residual": 0.00353067748559018,
+          "expansions": 0.0
+        },
+        "chain96": {
+          "success": 0.016666666666666666,
+          "depth": 8.0,
+          "residual": 0.0038253952380424986,
+          "expansions": 0.0
+        },
+        "all": {
+          "success": 0.2833333333333333,
+          "depth": 8.0,
+          "residual": 0.0034217403270304205,
+          "expansions": 0.0
+        }
+      },
+      "landmark": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 11.95
+        },
+        "random64": {
+          "success": 0.875,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.025
+        },
+        "modular64": {
+          "success": 0.75,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 19.125
+        },
+        "chain96": {
+          "success": 0.7,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 20.975
+        },
+        "all": {
+          "success": 0.83125,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 18.01875
+        }
+      },
+      "zero": {
+        "random32": {
+          "success": 1.0,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 21.85
+        },
+        "random64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.4
+        },
+        "modular64": {
+          "success": 0.3,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 28.525
+        },
+        "chain96": {
+          "success": 0.2,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 30.075
+        },
+        "all": {
+          "success": 0.45,
+          "depth": 0.0,
+          "residual": 0.0,
+          "expansions": 27.2125
+        }
+      }
+    }
+  },
+  "gates": {
+    "11_free": {
+      "fixed32": 0.825,
+      "selected": {
+        "threshold": 0.1,
+        "success": 0.85,
+        "mean_depth": 8.0
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.825,
+          "mean_depth": 16.8
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.825,
+          "mean_depth": 16.0
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.825,
+          "mean_depth": 15.2
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.85,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.85,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.825,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "11_consistency": {
+      "fixed32": 0.875,
+      "selected": {
+        "threshold": 0.2,
+        "success": 0.85,
+        "mean_depth": 8.0
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.875,
+          "mean_depth": 23.2
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.875,
+          "mean_depth": 16.0
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.875,
+          "mean_depth": 15.0
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.875,
+          "mean_depth": 9.6
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.85,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.875,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "11_contractive": {
+      "fixed32": 0.475,
+      "selected": {
+        "threshold": 0.025,
+        "success": 0.45,
+        "mean_depth": 7.1
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.475,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.45,
+          "mean_depth": 7.1
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.425,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.425,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.425,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.475,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "22_free": {
+      "fixed32": 0.8,
+      "selected": {
+        "threshold": 0.2,
+        "success": 0.8,
+        "mean_depth": 8.0
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.8,
+          "mean_depth": 17.6
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.8,
+          "mean_depth": 16.0
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.8,
+          "mean_depth": 15.8
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.8,
+          "mean_depth": 11.6
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.8,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.8,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "22_consistency": {
+      "fixed32": 0.825,
+      "selected": {
+        "threshold": 0.1,
+        "success": 0.825,
+        "mean_depth": 29.2
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.825,
+          "mean_depth": 32.0
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.825,
+          "mean_depth": 32.0
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.825,
+          "mean_depth": 30.4
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.825,
+          "mean_depth": 29.2
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.725,
+          "mean_depth": 21.8
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.825,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "22_contractive": {
+      "fixed32": 0.55,
+      "selected": {
+        "threshold": 0.05,
+        "success": 0.575,
+        "mean_depth": 4.0
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.55,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.55,
+          "mean_depth": 4.9
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.575,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.575,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.575,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.55,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "33_free": {
+      "fixed32": 0.95,
+      "selected": {
+        "threshold": 0.2,
+        "success": 0.925,
+        "mean_depth": 9.8
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.95,
+          "mean_depth": 26.8
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.95,
+          "mean_depth": 23.2
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.925,
+          "mean_depth": 15.8
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.925,
+          "mean_depth": 13.4
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.925,
+          "mean_depth": 9.8
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.95,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "33_consistency": {
+      "fixed32": 0.925,
+      "selected": {
+        "threshold": 0.2,
+        "success": 0.925,
+        "mean_depth": 8.0
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.925,
+          "mean_depth": 22.0
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.925,
+          "mean_depth": 16.4
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.925,
+          "mean_depth": 14.2
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.925,
+          "mean_depth": 11.0
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.925,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.925,
+          "mean_depth": 32.0
+        }
+      ]
+    },
+    "33_contractive": {
+      "fixed32": 0.55,
+      "selected": {
+        "threshold": 0.025,
+        "success": 0.55,
+        "mean_depth": 7.1
+      },
+      "candidates": [
+        {
+          "threshold": 0.01,
+          "success": 0.55,
+          "mean_depth": 8.0
+        },
+        {
+          "threshold": 0.025,
+          "success": 0.55,
+          "mean_depth": 7.1
+        },
+        {
+          "threshold": 0.05,
+          "success": 0.45,
+          "mean_depth": 4.5
+        },
+        {
+          "threshold": 0.1,
+          "success": 0.45,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.2,
+          "success": 0.45,
+          "mean_depth": 4.0
+        },
+        {
+          "threshold": 0.0,
+          "success": 0.55,
+          "mean_depth": 32.0
+        }
+      ]
+    }
+  },
+  "training": {
+    "11_free": {
+      "loss": [
+        1.6571331024169922,
+        1.7861649990081787,
+        1.926652431488037,
+        1.6450190544128418,
+        1.8465182781219482,
+        1.9526724815368652,
+        1.67026686668396,
+        2.1252689361572266,
+        1.8700917959213257,
+        1.4663782119750977,
+        1.5261213779449463,
+        1.5416676998138428,
+        1.5258318185806274,
+        2.01191782951355,
+        1.8968331813812256,
+        1.5801432132720947,
+        1.137134075164795,
+        1.6266413927078247,
+        1.789745807647705,
+        1.261793613433838,
+        1.623162031173706,
+        1.693373441696167,
+        1.280630111694336,
+        1.4289617538452148,
+        1.033664584159851,
+        1.3742427825927734,
+        1.833777666091919,
+        1.1807262897491455,
+        1.5467387437820435,
+        2.2776856422424316,
+        1.378328800201416,
+        1.73775053024292,
+        2.3841185569763184,
+        1.4159879684448242,
+        1.4146440029144287,
+        1.3718066215515137,
+        1.214623212814331,
+        1.3299109935760498,
+        1.1856253147125244,
+        1.1987088918685913,
+        1.113214135169983,
+        1.0043189525604248,
+        1.3873292207717896,
+        1.1735635995864868,
+        1.0922417640686035,
+        1.4742372035980225,
+        0.850909948348999,
+        1.618908405303955,
+        1.4373722076416016,
+        1.5251246690750122,
+        1.8333740234375,
+        1.2979862689971924,
+        1.6391488313674927,
+        1.3563523292541504,
+        1.6584991216659546,
+        1.0566606521606445,
+        1.414978265762329,
+        0.997241735458374,
+        1.6141568422317505,
+        2.2269487380981445,
+        1.0516983270645142,
+        1.7348284721374512,
+        3.0521581172943115,
+        1.1642781496047974,
+        1.0529582500457764,
+        1.916597843170166,
+        0.9958716630935669,
+        1.4137802124023438,
+        3.381741523742676,
+        0.9293996691703796,
+        1.1069245338439941,
+        1.7607802152633667,
+        0.9579346179962158,
+        0.9028542041778564,
+        3.5658862590789795,
+        0.8523650765419006,
+        0.7009463310241699,
+        3.2759437561035156,
+        0.9933311939239502,
+        1.4015434980392456,
+        2.7383038997650146,
+        0.9235983490943909,
+        1.384446144104004,
+        2.5596890449523926,
+        0.7451091408729553,
+        1.5888950824737549,
+        0.8581215143203735,
+        1.7241787910461426,
+        1.7231875658035278,
+        1.239208459854126,
+        1.6206618547439575,
+        1.4323428869247437,
+        1.1931085586547852,
+        1.024636149406433,
+        1.257876992225647,
+        1.116175889968872,
+        1.3989629745483398,
+        1.4587550163269043,
+        1.4796556234359741,
+        1.154544711112976
+      ],
+      "row_norm": 4.808658599853516
+    },
+    "11_consistency": {
+      "loss": [
+        1.6571331024169922,
+        1.7861676216125488,
+        1.9266541004180908,
+        1.645000696182251,
+        1.8464956283569336,
+        1.9527119398117065,
+        1.6699349880218506,
+        2.125164747238159,
+        1.8700910806655884,
+        1.466597557067871,
+        1.526618242263794,
+        1.5418059825897217,
+        1.526383876800537,
+        2.0107014179229736,
+        1.895725131034851,
+        1.5794957876205444,
+        1.137093424797058,
+        1.6263223886489868,
+        1.7891566753387451,
+        1.2660579681396484,
+        1.6346068382263184,
+        1.6922094821929932,
+        1.2977020740509033,
+        1.4323748350143433,
+        1.0327646732330322,
+        1.3951551914215088,
+        2.1131107807159424,
+        1.1806855201721191,
+        1.582065224647522,
+        2.3930726051330566,
+        1.3769872188568115,
+        1.7554341554641724,
+        2.6502163410186768,
+        1.3778096437454224,
+        1.5068156719207764,
+        1.7491151094436646,
+        1.1942603588104248,
+        1.42149019241333,
+        1.4445242881774902,
+        1.1897473335266113,
+        1.1144582033157349,
+        1.1940282583236694,
+        1.376908779144287,
+        1.141083002090454,
+        1.0925880670547485,
+        1.4425104856491089,
+        1.211739182472229,
+        1.7241357564926147,
+        1.414412498474121,
+        1.354568600654602,
+        1.218669056892395,
+        1.2925429344177246,
+        2.9272308349609375,
+        3.2983176708221436,
+        1.6814361810684204,
+        1.0524318218231201,
+        1.5198330879211426,
+        1.0332621335983276,
+        0.6433172225952148,
+        3.2479536533355713,
+        1.0909374952316284,
+        2.383852243423462,
+        2.5021917819976807,
+        1.2713533639907837,
+        1.2891007661819458,
+        1.873299241065979,
+        1.2839832305908203,
+        1.417229413986206,
+        1.4305713176727295,
+        1.1173244714736938,
+        0.992641806602478,
+        1.1049679517745972,
+        1.009526252746582,
+        1.0755234956741333,
+        1.2166255712509155,
+        0.9506543874740601,
+        0.7157281041145325,
+        1.1206475496292114,
+        1.2116972208023071,
+        1.7755401134490967,
+        2.2175936698913574,
+        1.008717656135559,
+        1.4164154529571533,
+        2.535771131515503,
+        0.898208498954773,
+        1.6143012046813965,
+        1.5008100271224976,
+        1.559931755065918,
+        1.631795048713684,
+        2.855482578277588,
+        1.4738770723342896,
+        0.8639035820960999,
+        1.485476016998291,
+        1.241849422454834,
+        1.548924207687378,
+        1.2453651428222656,
+        1.3912403583526611,
+        1.0279479026794434,
+        1.3502699136734009,
+        1.1918725967407227
+      ],
+      "row_norm": 4.590639591217041
+    },
+    "11_contractive": {
+      "loss": [
+        1.6736974716186523,
+        1.880584716796875,
+        2.027451992034912,
+        1.6247377395629883,
+        1.909331202507019,
+        2.057631492614746,
+        1.6403816938400269,
+        2.1651487350463867,
+        1.9458609819412231,
+        1.508307933807373,
+        1.59434175491333,
+        1.6150341033935547,
+        1.6491608619689941,
+        2.06097149848938,
+        1.9557644128799438,
+        1.7084600925445557,
+        1.2791529893875122,
+        1.771584153175354,
+        1.9315671920776367,
+        1.3750052452087402,
+        1.8766794204711914,
+        1.8387842178344727,
+        1.399714708328247,
+        1.6655712127685547,
+        1.2968480587005615,
+        1.7668886184692383,
+        2.079840898513794,
+        1.4791218042373657,
+        1.9674949645996094,
+        1.6998260021209717,
+        1.658437967300415,
+        1.4274499416351318,
+        1.411097526550293,
+        1.6808011531829834,
+        1.6587225198745728,
+        1.7956457138061523,
+        1.4898011684417725,
+        1.7849915027618408,
+        1.4891576766967773,
+        1.5077348947525024,
+        1.5567381381988525,
+        1.4959378242492676,
+        1.6801329851150513,
+        1.6134494543075562,
+        1.5150645971298218,
+        1.7896002531051636,
+        1.3610666990280151,
+        2.0775418281555176,
+        1.8030567169189453,
+        1.722841739654541,
+        1.5231289863586426,
+        1.5860435962677002,
+        2.5406782627105713,
+        1.4272706508636475,
+        2.0096795558929443,
+        1.6044954061508179,
+        1.3295261859893799,
+        1.3694427013397217,
+        1.1891794204711914,
+        1.580081820487976,
+        1.450035810470581,
+        2.114814519882202,
+        1.4842077493667603,
+        1.628605842590332,
+        1.6779450178146362,
+        1.7354013919830322,
+        1.413082242012024,
+        1.7788808345794678,
+        1.7475999593734741,
+        1.3214067220687866,
+        1.3579061031341553,
+        1.3679102659225464,
+        1.2823472023010254,
+        1.4427982568740845,
+        1.6233179569244385,
+        1.270939588546753,
+        1.0983635187149048,
+        1.3998006582260132,
+        1.2723101377487183,
+        1.6236718893051147,
+        1.324127197265625,
+        1.3128652572631836,
+        1.891542911529541,
+        1.4258536100387573,
+        1.0929319858551025,
+        1.751358151435852,
+        1.183605432510376,
+        1.8266421556472778,
+        1.572782278060913,
+        1.8538098335266113,
+        1.7456293106079102,
+        1.226720929145813,
+        1.486143946647644,
+        1.261218786239624,
+        1.4796712398529053,
+        1.307753086090088,
+        1.6929795742034912,
+        1.3814547061920166,
+        1.2930108308792114,
+        1.429201602935791
+      ],
+      "row_norm": 0.9500000476837158
+    },
+    "22_free": {
+      "loss": [
+        1.881079912185669,
+        1.8525941371917725,
+        1.724468469619751,
+        1.6899378299713135,
+        1.8597066402435303,
+        1.8978426456451416,
+        1.6887102127075195,
+        1.7694090604782104,
+        2.0956404209136963,
+        1.6482186317443848,
+        1.6756913661956787,
+        1.6913394927978516,
+        1.4432485103607178,
+        1.42386794090271,
+        1.8162133693695068,
+        1.806452751159668,
+        1.6385523080825806,
+        1.5250191688537598,
+        1.7819905281066895,
+        1.6092734336853027,
+        1.8268373012542725,
+        1.607475757598877,
+        1.6849932670593262,
+        1.6613974571228027,
+        1.7132868766784668,
+        1.613434076309204,
+        1.6576619148254395,
+        1.4568841457366943,
+        1.3573193550109863,
+        1.2338210344314575,
+        1.9510900974273682,
+        2.0078511238098145,
+        3.3933472633361816,
+        1.6560969352722168,
+        2.2136483192443848,
+        2.1464595794677734,
+        1.3583526611328125,
+        1.0728367567062378,
+        3.2721168994903564,
+        2.106008291244507,
+        1.597337007522583,
+        2.865311861038208,
+        2.135164976119995,
+        1.331366777420044,
+        2.8149940967559814,
+        1.302534818649292,
+        1.4675583839416504,
+        2.01395583152771,
+        1.3605329990386963,
+        1.7900619506835938,
+        4.052728176116943,
+        1.271703839302063,
+        2.357177257537842,
+        2.51662015914917,
+        1.4876009225845337,
+        1.1098854541778564,
+        1.298678994178772,
+        1.7321994304656982,
+        1.5968763828277588,
+        1.7632163763046265,
+        1.4363887310028076,
+        1.5480294227600098,
+        1.0185744762420654,
+        1.1330455541610718,
+        1.651016354560852,
+        1.722320556640625,
+        1.3584175109863281,
+        1.3200352191925049,
+        0.8314887285232544,
+        1.5975968837738037,
+        1.2400426864624023,
+        1.8943111896514893,
+        1.2963424921035767,
+        1.4575159549713135,
+        1.2744295597076416,
+        1.407383680343628,
+        1.7064096927642822,
+        2.352670907974243,
+        1.2028374671936035,
+        1.3003928661346436,
+        0.9351740479469299,
+        1.0514798164367676,
+        1.4594438076019287,
+        1.913820505142212,
+        1.495466709136963,
+        1.1763453483581543,
+        1.1397039890289307,
+        1.7792551517486572,
+        2.1543264389038086,
+        1.4101555347442627,
+        1.4582480192184448,
+        1.013080358505249,
+        1.5787644386291504,
+        1.3125698566436768,
+        1.2647438049316406,
+        1.2385759353637695,
+        1.41238272190094,
+        1.1859289407730103,
+        1.3030006885528564,
+        0.9434962272644043
+      ],
+      "row_norm": 4.367313385009766
+    },
+    "22_consistency": {
+      "loss": [
+        1.881079912185669,
+        1.8526283502578735,
+        1.7259918451309204,
+        1.6901838779449463,
+        1.8623751401901245,
+        1.8985522985458374,
+        1.6902027130126953,
+        1.7681154012680054,
+        2.094618082046509,
+        1.6476070880889893,
+        1.675733208656311,
+        1.691383719444275,
+        1.4428987503051758,
+        1.422810435295105,
+        1.815771222114563,
+        1.8070271015167236,
+        1.6379965543746948,
+        1.524794340133667,
+        1.7818024158477783,
+        1.6083881855010986,
+        1.8259975910186768,
+        1.6068143844604492,
+        1.6864975690841675,
+        1.664305567741394,
+        1.7137075662612915,
+        1.6137794256210327,
+        1.6420539617538452,
+        1.4522693157196045,
+        1.3574244976043701,
+        1.3047627210617065,
+        1.9480540752410889,
+        2.0978076457977295,
+        3.690828561782837,
+        1.6444696187973022,
+        2.2266881465911865,
+        2.273592233657837,
+        1.344199538230896,
+        1.35405695438385,
+        3.7270264625549316,
+        2.151838779449463,
+        2.051914691925049,
+        3.5502917766571045,
+        2.1515438556671143,
+        1.1968916654586792,
+        2.3258087635040283,
+        1.2510972023010254,
+        1.3065298795700073,
+        1.571579933166504,
+        1.3653647899627686,
+        1.3792225122451782,
+        2.7339086532592773,
+        1.2350914478302002,
+        1.3096781969070435,
+        1.251064658164978,
+        1.4522464275360107,
+        1.0505346059799194,
+        1.3510065078735352,
+        1.7281949520111084,
+        1.1392937898635864,
+        1.8101862668991089,
+        1.3299624919891357,
+        1.3983741998672485,
+        1.8894696235656738,
+        1.083998680114746,
+        1.2075973749160767,
+        1.280831217765808,
+        1.2649693489074707,
+        1.2280768156051636,
+        1.283604383468628,
+        1.514153242111206,
+        1.0070973634719849,
+        1.8787438869476318,
+        1.2239892482757568,
+        1.3140864372253418,
+        1.4687700271606445,
+        1.3186876773834229,
+        1.4440052509307861,
+        2.9695534706115723,
+        1.08368980884552,
+        1.4828414916992188,
+        2.119368553161621,
+        0.9670718312263489,
+        1.0489983558654785,
+        0.9997392892837524,
+        1.3955967426300049,
+        1.2465368509292603,
+        1.7076245546340942,
+        1.5587794780731201,
+        1.3790611028671265,
+        1.3745672702789307,
+        1.1971015930175781,
+        0.8070393800735474,
+        2.180481433868408,
+        1.2005183696746826,
+        1.1650663614273071,
+        1.6600968837738037,
+        1.3028080463409424,
+        1.5202240943908691,
+        1.8366014957427979,
+        0.9877889156341553
+      ],
+      "row_norm": 4.663055419921875
+    },
+    "22_contractive": {
+      "loss": [
+        1.8923578262329102,
+        1.9114872217178345,
+        1.5925472974777222,
+        1.7660865783691406,
+        1.7374272346496582,
+        1.9177440404891968,
+        1.700914978981018,
+        1.7834210395812988,
+        2.0961058139801025,
+        1.6732244491577148,
+        1.7168502807617188,
+        1.7375986576080322,
+        1.5156242847442627,
+        1.488898754119873,
+        1.8781318664550781,
+        1.857360601425171,
+        1.7105967998504639,
+        1.6046698093414307,
+        1.854933261871338,
+        1.7085868120193481,
+        1.9299015998840332,
+        1.7144358158111572,
+        1.7229926586151123,
+        1.867421269416809,
+        1.8178248405456543,
+        1.8544365167617798,
+        1.8652222156524658,
+        1.6075794696807861,
+        1.5581233501434326,
+        1.7586169242858887,
+        2.142104387283325,
+        1.914945125579834,
+        1.5290248394012451,
+        1.5850701332092285,
+        1.450418472290039,
+        2.0488100051879883,
+        1.5756444931030273,
+        1.430098056793213,
+        1.7982778549194336,
+        2.206519365310669,
+        1.537867784500122,
+        1.899897575378418,
+        2.3581602573394775,
+        1.610548973083496,
+        1.5628598928451538,
+        1.4301652908325195,
+        1.7706515789031982,
+        1.7209880352020264,
+        1.5862329006195068,
+        1.7941516637802124,
+        2.4069442749023438,
+        1.473572015762329,
+        1.8604333400726318,
+        1.3508734703063965,
+        1.6510391235351562,
+        1.5256974697113037,
+        1.747377634048462,
+        1.9737964868545532,
+        1.5039411783218384,
+        1.6013271808624268,
+        1.5596823692321777,
+        1.9026321172714233,
+        1.4962302446365356,
+        1.327944040298462,
+        1.6935642957687378,
+        1.3437371253967285,
+        1.528922438621521,
+        1.4771811962127686,
+        1.4475910663604736,
+        1.7533636093139648,
+        1.2053828239440918,
+        1.3883280754089355,
+        1.4977617263793945,
+        1.6261769533157349,
+        1.8245949745178223,
+        1.53363037109375,
+        1.5877431631088257,
+        1.2959588766098022,
+        1.3543617725372314,
+        1.3759381771087646,
+        1.2935712337493896,
+        1.1831406354904175,
+        1.4579007625579834,
+        1.5355584621429443,
+        1.7050094604492188,
+        1.1609578132629395,
+        1.5636372566223145,
+        1.9222208261489868,
+        1.9756059646606445,
+        1.0735293626785278,
+        1.5009922981262207,
+        1.1795297861099243,
+        1.7243520021438599,
+        1.44001305103302,
+        1.378788709640503,
+        1.1788723468780518,
+        1.5113279819488525,
+        1.2786935567855835,
+        1.568015456199646,
+        1.1137409210205078
+      ],
+      "row_norm": 0.949999988079071
+    },
+    "33_free": {
+      "loss": [
+        1.7902729511260986,
+        1.566214680671692,
+        1.7416174411773682,
+        2.1647024154663086,
+        1.6809030771255493,
+        2.060112953186035,
+        1.4809730052947998,
+        2.048884630203247,
+        2.01112961769104,
+        2.031275749206543,
+        1.9871044158935547,
+        1.904887318611145,
+        1.596695899963379,
+        2.062986135482788,
+        1.8569748401641846,
+        1.562623143196106,
+        1.5901190042495728,
+        1.970381498336792,
+        1.5507175922393799,
+        1.310762882232666,
+        1.523950457572937,
+        1.3987306356430054,
+        1.4557898044586182,
+        2.1523683071136475,
+        1.7102997303009033,
+        1.4427895545959473,
+        1.4738478660583496,
+        1.332243800163269,
+        1.6400928497314453,
+        1.073659896850586,
+        1.6850963830947876,
+        1.4495558738708496,
+        2.2531802654266357,
+        1.6602609157562256,
+        1.204887866973877,
+        2.4297478199005127,
+        1.295091152191162,
+        2.0359530448913574,
+        3.380797863006592,
+        1.636535882949829,
+        1.3106236457824707,
+        2.643983840942383,
+        1.4643597602844238,
+        1.939747929573059,
+        2.4427924156188965,
+        1.9705712795257568,
+        1.154447078704834,
+        2.257368564605713,
+        1.1885465383529663,
+        0.7948086261749268,
+        2.4756698608398438,
+        1.226660132408142,
+        0.7706687450408936,
+        1.3500583171844482,
+        1.1300225257873535,
+        0.9858975410461426,
+        2.135563611984253,
+        1.5426740646362305,
+        0.9953392744064331,
+        1.4415127038955688,
+        1.7492835521697998,
+        1.4091129302978516,
+        1.9576998949050903,
+        1.4668858051300049,
+        1.036794900894165,
+        1.3781715631484985,
+        1.1927781105041504,
+        1.9172344207763672,
+        1.8603062629699707,
+        0.8459885716438293,
+        0.8138831257820129,
+        1.46392822265625,
+        1.2939646244049072,
+        0.9351228475570679,
+        1.6047857999801636,
+        0.9289287328720093,
+        0.9499552249908447,
+        1.616743564605713,
+        1.0389070510864258,
+        0.8866804838180542,
+        1.6040065288543701,
+        0.9010000824928284,
+        0.9060008525848389,
+        1.3366105556488037,
+        1.2843806743621826,
+        1.1126410961151123,
+        1.3733868598937988,
+        1.0218746662139893,
+        1.3903309106826782,
+        1.4895790815353394,
+        1.0951168537139893,
+        0.900338888168335,
+        1.1053736209869385,
+        1.0529893636703491,
+        1.8208589553833008,
+        2.4393258094787598,
+        1.1400201320648193,
+        1.1163177490234375,
+        0.9307994842529297,
+        1.3526359796524048
+      ],
+      "row_norm": 5.334530830383301
+    },
+    "33_consistency": {
+      "loss": [
+        1.7902729511260986,
+        1.5662587881088257,
+        1.7417372465133667,
+        2.1644325256347656,
+        1.681034803390503,
+        2.0590498447418213,
+        1.482673168182373,
+        2.047208786010742,
+        2.0116491317749023,
+        2.0315046310424805,
+        1.9895541667938232,
+        1.9062004089355469,
+        1.5980224609375,
+        2.0634355545043945,
+        1.857038140296936,
+        1.5628679990768433,
+        1.5904473066329956,
+        1.9716506004333496,
+        1.551283359527588,
+        1.3111531734466553,
+        1.5249128341674805,
+        1.3982205390930176,
+        1.4574421644210815,
+        2.1559407711029053,
+        1.7118817567825317,
+        1.4464647769927979,
+        1.4828155040740967,
+        1.3379170894622803,
+        1.660968542098999,
+        1.148050308227539,
+        1.673896312713623,
+        1.407551646232605,
+        2.271279811859131,
+        1.6404929161071777,
+        1.2265715599060059,
+        3.017886161804199,
+        1.3216344118118286,
+        2.414971113204956,
+        4.0307230949401855,
+        1.6382339000701904,
+        1.422337532043457,
+        3.209226369857788,
+        1.4963204860687256,
+        2.3833463191986084,
+        3.0640549659729004,
+        1.9772729873657227,
+        1.473871111869812,
+        3.543273448944092,
+        1.2764220237731934,
+        1.5758271217346191,
+        2.8161184787750244,
+        1.1909523010253906,
+        0.9550532102584839,
+        1.9969227313995361,
+        1.0941381454467773,
+        1.2659865617752075,
+        2.7780227661132812,
+        1.494716763496399,
+        1.0651752948760986,
+        1.9712932109832764,
+        1.7212011814117432,
+        1.276691198348999,
+        1.78219473361969,
+        1.4400765895843506,
+        1.1293280124664307,
+        2.647078037261963,
+        1.193984866142273,
+        1.9675966501235962,
+        1.742565393447876,
+        0.9363358020782471,
+        1.023301362991333,
+        1.4790236949920654,
+        1.3057876825332642,
+        1.070689082145691,
+        2.4001762866973877,
+        0.9310473799705505,
+        0.9884002208709717,
+        1.2865556478500366,
+        1.0483734607696533,
+        0.9400352239608765,
+        1.2760392427444458,
+        0.9065927267074585,
+        1.1814942359924316,
+        1.0078575611114502,
+        1.23246169090271,
+        1.1885404586791992,
+        1.5754846334457397,
+        0.9527088403701782,
+        1.4120815992355347,
+        0.8679772615432739,
+        1.082828402519226,
+        1.5466794967651367,
+        2.3526551723480225,
+        1.037912368774414,
+        2.1573116779327393,
+        2.0363686084747314,
+        1.1635891199111938,
+        1.2034331560134888,
+        0.991293728351593,
+        1.3253791332244873
+      ],
+      "row_norm": 5.2761688232421875
+    },
+    "33_contractive": {
+      "loss": [
+        1.7833352088928223,
+        1.5964992046356201,
+        1.7552756071090698,
+        2.2158000469207764,
+        1.7235159873962402,
+        2.151881456375122,
+        1.4889779090881348,
+        2.1587865352630615,
+        2.0645623207092285,
+        2.100148916244507,
+        1.9696221351623535,
+        1.9339208602905273,
+        1.6434545516967773,
+        2.1429519653320312,
+        1.8977916240692139,
+        1.6570115089416504,
+        1.7069103717803955,
+        1.9569978713989258,
+        1.6640392541885376,
+        1.4538953304290771,
+        1.6534652709960938,
+        1.5748772621154785,
+        1.5767555236816406,
+        2.2470805644989014,
+        1.8630878925323486,
+        1.6599977016448975,
+        1.6780385971069336,
+        1.4738842248916626,
+        1.9493402242660522,
+        1.5502150058746338,
+        1.9056382179260254,
+        1.5920330286026,
+        1.4798424243927002,
+        1.877949833869934,
+        1.6017541885375977,
+        1.3331587314605713,
+        1.5078870058059692,
+        1.889740228652954,
+        1.2307443618774414,
+        1.9853541851043701,
+        1.519497036933899,
+        1.9436174631118774,
+        1.7335090637207031,
+        1.839849591255188,
+        1.455130934715271,
+        2.2913031578063965,
+        1.584643840789795,
+        1.5973191261291504,
+        1.4725260734558105,
+        1.2627815008163452,
+        1.5671883821487427,
+        1.4772109985351562,
+        1.3316084146499634,
+        1.654823660850525,
+        1.3888393640518188,
+        1.39458429813385,
+        2.0540292263031006,
+        1.7821128368377686,
+        1.6078827381134033,
+        1.4871872663497925,
+        2.10604190826416,
+        1.4618568420410156,
+        1.439516305923462,
+        1.688295841217041,
+        1.3996082544326782,
+        1.5310466289520264,
+        1.4546918869018555,
+        2.112222194671631,
+        1.5096312761306763,
+        1.0843722820281982,
+        1.269708275794983,
+        1.6705703735351562,
+        1.598799228668213,
+        1.356188416481018,
+        1.720688819885254,
+        1.2146704196929932,
+        1.2993344068527222,
+        1.5603071451187134,
+        1.3079824447631836,
+        1.3470063209533691,
+        1.341860055923462,
+        1.1744493246078491,
+        1.475341558456421,
+        1.1731430292129517,
+        1.475433349609375,
+        1.5619169473648071,
+        1.7429931163787842,
+        1.1904687881469727,
+        1.7164210081100464,
+        1.1534276008605957,
+        1.3350677490234375,
+        1.3490151166915894,
+        1.4134024381637573,
+        1.3042881488800049,
+        1.65072762966156,
+        1.7617151737213135,
+        1.433115005493164,
+        1.5756373405456543,
+        1.2447987794876099,
+        1.4034923315048218
+      ],
+      "row_norm": 0.9500001072883606
+    }
+  },
+  "rows": 14400,
+  "parameters": 1249,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5"
+}

@@ -1,0 +1,2369 @@
+{
+  "results": [
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 9,
+      "refuted": 50,
+      "unknown": 41,
+      "mean_firings": 29.09,
+      "mean_scc_switches": 28.09,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "standard",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_topological": 73,
+        "cone_distance": 27
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 15,
+      "refuted": 50,
+      "unknown": 35,
+      "mean_firings": 55.52,
+      "mean_scc_switches": 54.52,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.15,
+      "mean_scc_switches": 46.15,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_topological": 73,
+        "cone_distance": 27
+      }
+    },
+    {
+      "seed": 11,
+      "split": "deep",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 29.64,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 23.54,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 84,
+        "scc_topological": 15,
+        "scc_adaptive": 1
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 13,
+      "refuted": 50,
+      "unknown": 37,
+      "mean_firings": 56.64,
+      "mean_scc_switches": 47.19,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.9,
+      "mean_scc_switches": 33.09,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 84,
+        "scc_topological": 15,
+        "scc_adaptive": 1
+      }
+    },
+    {
+      "seed": 11,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 9.46,
+      "mean_scc_switches": 0.61,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 7.96,
+      "mean_scc_switches": 0.3,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.31,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 91,
+        "scc_topological": 9
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 8.67,
+      "mean_scc_switches": 0.41,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.77,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 91,
+        "scc_topological": 9
+      }
+    },
+    {
+      "seed": 11,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 9,
+      "refuted": 50,
+      "unknown": 41,
+      "mean_firings": 29.09,
+      "mean_scc_switches": 28.09,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "standard",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 15,
+      "refuted": 50,
+      "unknown": 35,
+      "mean_firings": 55.52,
+      "mean_scc_switches": 54.52,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.15,
+      "mean_scc_switches": 46.15,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "deep",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 29.64,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 23.54,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 13,
+      "refuted": 50,
+      "unknown": 37,
+      "mean_firings": 56.64,
+      "mean_scc_switches": 47.19,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.9,
+      "mean_scc_switches": 33.09,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 9.46,
+      "mean_scc_switches": 0.61,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 7.96,
+      "mean_scc_switches": 0.3,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.31,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 24,
+        "scc_topological": 76
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 8.67,
+      "mean_scc_switches": 0.41,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.77,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 24,
+        "scc_topological": 76
+      }
+    },
+    {
+      "seed": 22,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 9,
+      "refuted": 50,
+      "unknown": 41,
+      "mean_firings": 29.09,
+      "mean_scc_switches": 28.09,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 24,
+      "mean_scc_switches": 23,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 14.54,
+      "mean_scc_switches": 13.54,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "standard",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 31.28,
+      "mean_scc_switches": 30.28,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 31,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.53,
+      "mean_scc_switches": 22.53,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 15,
+      "refuted": 50,
+      "unknown": 35,
+      "mean_firings": 55.52,
+      "mean_scc_switches": 54.52,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.15,
+      "mean_scc_switches": 46.15,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.08,
+      "mean_scc_switches": 29.08,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "deep",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 60.07,
+      "mean_scc_switches": 59.07,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 29.64,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 0,
+      "refuted": 0,
+      "unknown": 100,
+      "mean_firings": 32,
+      "mean_scc_switches": 23.54,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 0,
+      "refuted": 50,
+      "unknown": 50,
+      "mean_firings": 23.74,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 13,
+      "refuted": 50,
+      "unknown": 37,
+      "mean_firings": 56.64,
+      "mean_scc_switches": 47.19,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 47.9,
+      "mean_scc_switches": 33.09,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 30.09,
+      "mean_scc_switches": 15.28,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "cyclic",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 62.01,
+      "mean_scc_switches": 48.54,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 9.46,
+      "mean_scc_switches": 0.61,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 43,
+      "unknown": 7,
+      "mean_firings": 7.96,
+      "mean_scc_switches": 0.3,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.31,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 47,
+      "unknown": 3,
+      "mean_firings": 6.19,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 74,
+        "scc_adaptive": 26
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 32,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_fifo",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "full_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 8.67,
+      "mean_scc_switches": 0.41,
+      "arms": {
+        "full_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "cone_distance",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_topological",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.77,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_topological": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "scc_adaptive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "scc_adaptive": 100
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "learned_scheduler",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 6.65,
+      "mean_scc_switches": 0.03,
+      "arms": {
+        "cone_distance": 74,
+        "scc_adaptive": 26
+      }
+    },
+    {
+      "seed": 33,
+      "split": "random_shift",
+      "budget": 64,
+      "method": "exhaustive",
+      "proved": 50,
+      "refuted": 50,
+      "unknown": 0,
+      "mean_firings": 10.17,
+      "mean_scc_switches": 0.69,
+      "arms": {
+        "full_fifo": 100
+      }
+    }
+  ],
+  "primary_budget": 32
+}

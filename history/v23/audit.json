@@ -1,0 +1,17 @@
+{
+  "aggregate_checks": 42,
+  "exact_search_certificates": 68,
+  "exact_width_checks": 48,
+  "exhaustive_assignments": 192000,
+  "feasible_assignments": 504,
+  "node_bound_replays": 8948,
+  "numeric_reference_interval_checks": 375,
+  "prior_fingerprints": 114,
+  "promotion_reproduced": true,
+  "root_bound_replays": 420,
+  "router_predictions": 84,
+  "search_replays": 420,
+  "small_bound_checks": 288,
+  "small_conditional_problems": 48,
+  "tasks": 84
+}

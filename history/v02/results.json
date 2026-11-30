@@ -1,0 +1,1060 @@
+{
+  "parameters": 20855,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "pretrain_steps": 200,
+  "training_sequences": 1133,
+  "rl_transitions_per_arm": 11520,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "task_sha256": "d5da7834aaa43b856fd3fe1e17babdd5580d6af1b0d3bbd6fe586909a81c6579",
+  "summary": {
+    "random": {
+      "test": {
+        "mean": 0.02,
+        "seed_values": [
+          0.01,
+          0.03,
+          0.02
+        ],
+        "seed_sd": 0.01
+      },
+      "ood": {
+        "mean": 0.006666666666666667,
+        "seed_values": [
+          0.0,
+          0.01,
+          0.01
+        ],
+        "seed_sd": 0.005773502691896258
+      },
+      "validation_action": {
+        "mean": 0.27793167034784955,
+        "seed_values": [
+          0.31578946113586426,
+          0.23545706272125244,
+          0.2825484871864319
+        ],
+        "seed_sd": 0.04036470992156075
+      },
+      "validation_nll": {
+        "mean": 5.4747207959493,
+        "seed_values": [
+          5.480693817138672,
+          5.530257225036621,
+          5.413211345672607
+        ],
+        "seed_sd": 0.05875110386724936
+      }
+    },
+    "sequence_pretraining": {
+      "test": {
+        "mean": 0.08,
+        "seed_values": [
+          0.08,
+          0.05,
+          0.11
+        ],
+        "seed_sd": 0.03
+      },
+      "ood": {
+        "mean": 0.05333333333333333,
+        "seed_values": [
+          0.06,
+          0.02,
+          0.08
+        ],
+        "seed_sd": 0.030550504633038933
+      },
+      "validation_action": {
+        "mean": 0.5124653776486715,
+        "seed_values": [
+          0.5152354836463928,
+          0.5180055499076843,
+          0.5041550993919373
+        ],
+        "seed_sd": 0.007328974027873781
+      },
+      "validation_nll": {
+        "mean": 1.9698184331258137,
+        "seed_values": [
+          1.9728842973709106,
+          1.988312005996704,
+          1.9482589960098267
+        ],
+        "seed_sd": 0.020201746086149296
+      }
+    },
+    "pretrained_rl": {
+      "test": {
+        "mean": 0.05666666666666667,
+        "seed_values": [
+          0.05,
+          0.04,
+          0.08
+        ],
+        "seed_sd": 0.020816659994661327
+      },
+      "ood": {
+        "mean": 0.02333333333333333,
+        "seed_values": [
+          0.03,
+          0.01,
+          0.03
+        ],
+        "seed_sd": 0.011547005383792514
+      },
+      "validation_action": {
+        "mean": 0.5041551291942596,
+        "seed_values": [
+          0.4736842215061188,
+          0.5235456824302673,
+          0.5152354836463928
+        ],
+        "seed_sd": 0.02671370458138068
+      },
+      "validation_nll": {
+        "mean": 1.9548544883728027,
+        "seed_values": [
+          2.0003163814544678,
+          1.952260971069336,
+          1.9119861125946045
+        ],
+        "seed_sd": 0.04422220989747651
+      }
+    },
+    "pretrained_shaped_rl": {
+      "test": {
+        "mean": 0.09999999999999999,
+        "seed_values": [
+          0.12,
+          0.06,
+          0.12
+        ],
+        "seed_sd": 0.034641016151377546
+      },
+      "ood": {
+        "mean": 0.043333333333333335,
+        "seed_values": [
+          0.04,
+          0.03,
+          0.06
+        ],
+        "seed_sd": 0.015275252316519466
+      },
+      "validation_action": {
+        "mean": 0.5170821746190389,
+        "seed_values": [
+          0.49861496686935425,
+          0.5318559408187866,
+          0.5207756161689758
+        ],
+        "seed_sd": 0.016925475477481005
+      },
+      "validation_nll": {
+        "mean": 1.9243216911951702,
+        "seed_values": [
+          1.9409536123275757,
+          1.9472085237503052,
+          1.8848029375076294
+        ],
+        "seed_sd": 0.03436684301749189
+      }
+    },
+    "pretrained_shaped_retention": {
+      "test": {
+        "mean": 0.08666666666666667,
+        "seed_values": [
+          0.08,
+          0.05,
+          0.13
+        ],
+        "seed_sd": 0.0404145188432738
+      },
+      "ood": {
+        "mean": 0.05,
+        "seed_values": [
+          0.05,
+          0.03,
+          0.07
+        ],
+        "seed_sd": 0.020000000000000004
+      },
+      "validation_action": {
+        "mean": 0.5198522607485453,
+        "seed_values": [
+          0.5124653577804565,
+          0.5290858745574951,
+          0.5180055499076843
+        ],
+        "seed_sd": 0.00846275074554783
+      },
+      "validation_nll": {
+        "mean": 1.941535234451294,
+        "seed_values": [
+          1.9392744302749634,
+          1.9654279947280884,
+          1.91990327835083
+        ],
+        "seed_sd": 0.022846408403734662
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 11,
+      "arm": "random",
+      "rl": null,
+      "pretrain_curve": null,
+      "validation": {
+        "action_accuracy": 0.31578946113586426,
+        "weighted_token_nll": 5.480693817138672
+      },
+      "test": {
+        "success_rate": 0.01,
+        "successes": 1,
+        "tasks": 100,
+        "collision_rate": 0.6576503835284618
+      },
+      "ood": {
+        "success_rate": 0.0,
+        "successes": 0,
+        "tasks": 100,
+        "collision_rate": 0.777
+      }
+    },
+    {
+      "seed": 11,
+      "arm": "sequence_pretraining",
+      "rl": null,
+      "pretrain_curve": [
+        [
+          1,
+          5.4704976081848145
+        ],
+        [
+          50,
+          2.326932668685913
+        ],
+        [
+          100,
+          2.0570521354675293
+        ],
+        [
+          150,
+          1.732318639755249
+        ],
+        [
+          200,
+          1.3882018327713013
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5152354836463928,
+        "weighted_token_nll": 1.9728842973709106
+      },
+      "test": {
+        "success_rate": 0.08,
+        "successes": 8,
+        "tasks": 100,
+        "collision_rate": 0.7725118483412322
+      },
+      "ood": {
+        "success_rate": 0.06,
+        "successes": 6,
+        "tasks": 100,
+        "collision_rate": 0.9304586768125133
+      }
+    },
+    {
+      "seed": 11,
+      "arm": "pretrained_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 418,
+        "successes": 278,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 97,
+            "episodes": 139,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 189,
+            "episodes": 281,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 278,
+            "episodes": 418,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4704976081848145
+        ],
+        [
+          50,
+          2.326932668685913
+        ],
+        [
+          100,
+          2.0570521354675293
+        ],
+        [
+          150,
+          1.732318639755249
+        ],
+        [
+          200,
+          1.3882018327713013
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.4736842215061188,
+        "weighted_token_nll": 2.0003163814544678
+      },
+      "test": {
+        "success_rate": 0.05,
+        "successes": 5,
+        "tasks": 100,
+        "collision_rate": 0.7717277486910995
+      },
+      "ood": {
+        "success_rate": 0.03,
+        "successes": 3,
+        "tasks": 100,
+        "collision_rate": 0.8872226787181594
+      }
+    },
+    {
+      "seed": 11,
+      "arm": "pretrained_shaped_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 461,
+        "successes": 327,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 116,
+            "episodes": 157,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 215,
+            "episodes": 302,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 327,
+            "episodes": 461,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4704976081848145
+        ],
+        [
+          50,
+          2.326932668685913
+        ],
+        [
+          100,
+          2.0570521354675293
+        ],
+        [
+          150,
+          1.732318639755249
+        ],
+        [
+          200,
+          1.3882018327713013
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.49861496686935425,
+        "weighted_token_nll": 1.9409536123275757
+      },
+      "test": {
+        "success_rate": 0.12,
+        "successes": 12,
+        "tasks": 100,
+        "collision_rate": 0.7198835647111509
+      },
+      "ood": {
+        "success_rate": 0.04,
+        "successes": 4,
+        "tasks": 100,
+        "collision_rate": 0.8813770219825798
+      }
+    },
+    {
+      "seed": 11,
+      "arm": "pretrained_shaped_retention",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 449,
+        "successes": 311,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": -3.474269760772586e-09
+          },
+          {
+            "update": 10,
+            "successes": 104,
+            "episodes": 146,
+            "kl": 0.0034430650994181633
+          },
+          {
+            "update": 20,
+            "successes": 221,
+            "episodes": 306,
+            "kl": 0.009927566163241863
+          },
+          {
+            "update": 30,
+            "successes": 311,
+            "episodes": 449,
+            "kl": 0.007164055481553078
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4704976081848145
+        ],
+        [
+          50,
+          2.326932668685913
+        ],
+        [
+          100,
+          2.0570521354675293
+        ],
+        [
+          150,
+          1.732318639755249
+        ],
+        [
+          200,
+          1.3882018327713013
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5124653577804565,
+        "weighted_token_nll": 1.9392744302749634
+      },
+      "test": {
+        "success_rate": 0.08,
+        "successes": 8,
+        "tasks": 100,
+        "collision_rate": 0.7221025420077553
+      },
+      "ood": {
+        "success_rate": 0.05,
+        "successes": 5,
+        "tasks": 100,
+        "collision_rate": 0.8997698263234987
+      }
+    },
+    {
+      "seed": 22,
+      "arm": "random",
+      "rl": null,
+      "pretrain_curve": null,
+      "validation": {
+        "action_accuracy": 0.23545706272125244,
+        "weighted_token_nll": 5.530257225036621
+      },
+      "test": {
+        "success_rate": 0.03,
+        "successes": 3,
+        "tasks": 100,
+        "collision_rate": 0.8267570900123304
+      },
+      "ood": {
+        "success_rate": 0.01,
+        "successes": 1,
+        "tasks": 100,
+        "collision_rate": 0.8102543399273314
+      }
+    },
+    {
+      "seed": 22,
+      "arm": "sequence_pretraining",
+      "rl": null,
+      "pretrain_curve": [
+        [
+          1,
+          5.531725883483887
+        ],
+        [
+          50,
+          2.2986202239990234
+        ],
+        [
+          100,
+          2.006479263305664
+        ],
+        [
+          150,
+          1.7033586502075195
+        ],
+        [
+          200,
+          1.4000823497772217
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5180055499076843,
+        "weighted_token_nll": 1.988312005996704
+      },
+      "test": {
+        "success_rate": 0.05,
+        "successes": 5,
+        "tasks": 100,
+        "collision_rate": 0.8614483047300125
+      },
+      "ood": {
+        "success_rate": 0.02,
+        "successes": 2,
+        "tasks": 100,
+        "collision_rate": 0.8981670061099797
+      }
+    },
+    {
+      "seed": 22,
+      "arm": "pretrained_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 426,
+        "successes": 289,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 88,
+            "episodes": 131,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 195,
+            "episodes": 283,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 289,
+            "episodes": 426,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.531725883483887
+        ],
+        [
+          50,
+          2.2986202239990234
+        ],
+        [
+          100,
+          2.006479263305664
+        ],
+        [
+          150,
+          1.7033586502075195
+        ],
+        [
+          200,
+          1.4000823497772217
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5235456824302673,
+        "weighted_token_nll": 1.952260971069336
+      },
+      "test": {
+        "success_rate": 0.04,
+        "successes": 4,
+        "tasks": 100,
+        "collision_rate": 0.8147687201825348
+      },
+      "ood": {
+        "success_rate": 0.01,
+        "successes": 1,
+        "tasks": 100,
+        "collision_rate": 0.854317998385795
+      }
+    },
+    {
+      "seed": 22,
+      "arm": "pretrained_shaped_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 427,
+        "successes": 295,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 102,
+            "episodes": 141,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 203,
+            "episodes": 288,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 295,
+            "episodes": 427,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.531725883483887
+        ],
+        [
+          50,
+          2.2986202239990234
+        ],
+        [
+          100,
+          2.006479263305664
+        ],
+        [
+          150,
+          1.7033586502075195
+        ],
+        [
+          200,
+          1.4000823497772217
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5318559408187866,
+        "weighted_token_nll": 1.9472085237503052
+      },
+      "test": {
+        "success_rate": 0.06,
+        "successes": 6,
+        "tasks": 100,
+        "collision_rate": 0.7994087837837838
+      },
+      "ood": {
+        "success_rate": 0.03,
+        "successes": 3,
+        "tasks": 100,
+        "collision_rate": 0.8556446637877854
+      }
+    },
+    {
+      "seed": 22,
+      "arm": "pretrained_shaped_retention",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 399,
+        "successes": 259,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 15,
+            "episodes": 15,
+            "kl": -1.2078089639544487e-09
+          },
+          {
+            "update": 10,
+            "successes": 90,
+            "episodes": 129,
+            "kl": 0.0018278309144079685
+          },
+          {
+            "update": 20,
+            "successes": 169,
+            "episodes": 263,
+            "kl": 0.0037440331652760506
+          },
+          {
+            "update": 30,
+            "successes": 259,
+            "episodes": 399,
+            "kl": 0.0035364425275474787
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.531725883483887
+        ],
+        [
+          50,
+          2.2986202239990234
+        ],
+        [
+          100,
+          2.006479263305664
+        ],
+        [
+          150,
+          1.7033586502075195
+        ],
+        [
+          200,
+          1.4000823497772217
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5290858745574951,
+        "weighted_token_nll": 1.9654279947280884
+      },
+      "test": {
+        "success_rate": 0.05,
+        "successes": 5,
+        "tasks": 100,
+        "collision_rate": 0.8114273754709084
+      },
+      "ood": {
+        "success_rate": 0.03,
+        "successes": 3,
+        "tasks": 100,
+        "collision_rate": 0.8998766447368421
+      }
+    },
+    {
+      "seed": 33,
+      "arm": "random",
+      "rl": null,
+      "pretrain_curve": null,
+      "validation": {
+        "action_accuracy": 0.2825484871864319,
+        "weighted_token_nll": 5.413211345672607
+      },
+      "test": {
+        "success_rate": 0.02,
+        "successes": 2,
+        "tasks": 100,
+        "collision_rate": 0.9698451507742462
+      },
+      "ood": {
+        "success_rate": 0.01,
+        "successes": 1,
+        "tasks": 100,
+        "collision_rate": 0.9709443099273608
+      }
+    },
+    {
+      "seed": 33,
+      "arm": "sequence_pretraining",
+      "rl": null,
+      "pretrain_curve": [
+        [
+          1,
+          5.4207963943481445
+        ],
+        [
+          50,
+          2.3054568767547607
+        ],
+        [
+          100,
+          1.993675708770752
+        ],
+        [
+          150,
+          1.7556575536727905
+        ],
+        [
+          200,
+          1.406262993812561
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5041550993919373,
+        "weighted_token_nll": 1.9482589960098267
+      },
+      "test": {
+        "success_rate": 0.11,
+        "successes": 11,
+        "tasks": 100,
+        "collision_rate": 0.8153982693587752
+      },
+      "ood": {
+        "success_rate": 0.08,
+        "successes": 8,
+        "tasks": 100,
+        "collision_rate": 0.8967672413793103
+      }
+    },
+    {
+      "seed": 33,
+      "arm": "pretrained_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 395,
+        "successes": 243,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 7,
+            "episodes": 7,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 79,
+            "episodes": 121,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 167,
+            "episodes": 261,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 243,
+            "episodes": 395,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4207963943481445
+        ],
+        [
+          50,
+          2.3054568767547607
+        ],
+        [
+          100,
+          1.993675708770752
+        ],
+        [
+          150,
+          1.7556575536727905
+        ],
+        [
+          200,
+          1.406262993812561
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5152354836463928,
+        "weighted_token_nll": 1.9119861125946045
+      },
+      "test": {
+        "success_rate": 0.08,
+        "successes": 8,
+        "tasks": 100,
+        "collision_rate": 0.8227956989247311
+      },
+      "ood": {
+        "success_rate": 0.03,
+        "successes": 3,
+        "tasks": 100,
+        "collision_rate": 0.8519736842105263
+      }
+    },
+    {
+      "seed": 33,
+      "arm": "pretrained_shaped_rl",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 421,
+        "successes": 277,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 7,
+            "episodes": 7,
+            "kl": 0.0
+          },
+          {
+            "update": 10,
+            "successes": 94,
+            "episodes": 135,
+            "kl": 0.0
+          },
+          {
+            "update": 20,
+            "successes": 204,
+            "episodes": 291,
+            "kl": 0.0
+          },
+          {
+            "update": 30,
+            "successes": 277,
+            "episodes": 421,
+            "kl": 0.0
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4207963943481445
+        ],
+        [
+          50,
+          2.3054568767547607
+        ],
+        [
+          100,
+          1.993675708770752
+        ],
+        [
+          150,
+          1.7556575536727905
+        ],
+        [
+          200,
+          1.406262993812561
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5207756161689758,
+        "weighted_token_nll": 1.8848029375076294
+      },
+      "test": {
+        "success_rate": 0.12,
+        "successes": 12,
+        "tasks": 100,
+        "collision_rate": 0.7812569894878103
+      },
+      "ood": {
+        "success_rate": 0.06,
+        "successes": 6,
+        "tasks": 100,
+        "collision_rate": 0.8478123018389346
+      }
+    },
+    {
+      "seed": 33,
+      "arm": "pretrained_shaped_retention",
+      "rl": {
+        "transitions": 11520,
+        "episodes": 406,
+        "successes": 264,
+        "curve": [
+          {
+            "update": 1,
+            "successes": 7,
+            "episodes": 7,
+            "kl": -1.964508555829525e-09
+          },
+          {
+            "update": 10,
+            "successes": 90,
+            "episodes": 130,
+            "kl": 0.0046417308039963245
+          },
+          {
+            "update": 20,
+            "successes": 175,
+            "episodes": 266,
+            "kl": 0.003043367527425289
+          },
+          {
+            "update": 30,
+            "successes": 264,
+            "episodes": 406,
+            "kl": 0.0035771229304373264
+          }
+        ]
+      },
+      "pretrain_curve": [
+        [
+          1,
+          5.4207963943481445
+        ],
+        [
+          50,
+          2.3054568767547607
+        ],
+        [
+          100,
+          1.993675708770752
+        ],
+        [
+          150,
+          1.7556575536727905
+        ],
+        [
+          200,
+          1.406262993812561
+        ]
+      ],
+      "validation": {
+        "action_accuracy": 0.5180055499076843,
+        "weighted_token_nll": 1.91990327835083
+      },
+      "test": {
+        "success_rate": 0.13,
+        "successes": 13,
+        "tasks": 100,
+        "collision_rate": 0.801946582163875
+      },
+      "ood": {
+        "success_rate": 0.07,
+        "successes": 7,
+        "tasks": 100,
+        "collision_rate": 0.8866595517609391
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "unique_tasks": 520,
+  "excluded_prior_masks": 2620,
+  "independent_shortest_paths": 520,
+  "trace_replays": 4320,
+  "verified_successes": 2527,
+  "aggregate_records": 60,
+  "bootstrap": [
+    {
+      "split": "standard",
+      "arm": "ph",
+      "difference": 0.0,
+      "map_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "split": "standard",
+      "arm": "metric",
+      "difference": -0.016666666666666666,
+      "map_bootstrap_95": [
+        -0.0375,
+        0.0
+      ]
+    },
+    {
+      "split": "standard",
+      "arm": "combined",
+      "difference": -0.016666666666666666,
+      "map_bootstrap_95": [
+        -0.0375,
+        0.0
+      ]
+    },
+    {
+      "split": "barrier",
+      "arm": "ph",
+      "difference": 0.008333333333333333,
+      "map_bootstrap_95": [
+        -0.008333333333333333,
+        0.025
+      ]
+    },
+    {
+      "split": "barrier",
+      "arm": "metric",
+      "difference": -0.008333333333333335,
+      "map_bootstrap_95": [
+        -0.03333333333333334,
+        0.020833333333333332
+      ]
+    },
+    {
+      "split": "barrier",
+      "arm": "combined",
+      "difference": -0.008333333333333335,
+      "map_bootstrap_95": [
+        -0.03333333333333334,
+        0.020833333333333332
+      ]
+    },
+    {
+      "split": "large9",
+      "arm": "ph",
+      "difference": -0.004166666666666667,
+      "map_bootstrap_95": [
+        -0.016666666666666666,
+        0.008333333333333333
+      ]
+    },
+    {
+      "split": "large9",
+      "arm": "metric",
+      "difference": -0.0125,
+      "map_bootstrap_95": [
+        -0.03333333333333333,
+        0.008333333333333333
+      ]
+    },
+    {
+      "split": "large9",
+      "arm": "combined",
+      "difference": -0.008333333333333333,
+      "map_bootstrap_95": [
+        -0.03333333333333333,
+        0.0125
+      ]
+    },
+    {
+      "split": "large11",
+      "arm": "ph",
+      "difference": 0.0,
+      "map_bootstrap_95": [
+        -0.0125,
+        0.0125
+      ]
+    },
+    {
+      "split": "large11",
+      "arm": "metric",
+      "difference": -0.008333333333333335,
+      "map_bootstrap_95": [
+        -0.03333333333333333,
+        0.016666666666666666
+      ]
+    },
+    {
+      "split": "large11",
+      "arm": "combined",
+      "difference": -0.008333333333333333,
+      "map_bootstrap_95": [
+        -0.0375,
+        0.020833333333333332
+      ]
+    }
+  ],
+  "bootstrap_scope": "paired map resampling, averaging fixed three seeds; exploratory, not across training seeds",
+  "reference_bfs_success": {
+    "validation": 1.0,
+    "standard": 1.0,
+    "barrier": 1.0,
+    "large9": 1.0,
+    "large11": 1.0
+  }
+}

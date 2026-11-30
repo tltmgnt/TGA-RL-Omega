@@ -1,0 +1,13 @@
+{
+  "tasks": 400,
+  "reference_labels": 400,
+  "prior_v08_fingerprints_checked": 480,
+  "proof_macro_evidence": 498,
+  "replayed_evaluations": 2880,
+  "certificates": 2508,
+  "macro_applications": 12352,
+  "aggregate_records": 48,
+  "memory_rebuild_verified": true,
+  "revocation_verified": true,
+  "tampered_payload_rejected": true
+}

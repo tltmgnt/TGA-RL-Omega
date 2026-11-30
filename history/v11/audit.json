@@ -1,0 +1,84 @@
+{
+  "tasks": 900,
+  "training_tasks": 340,
+  "validation_tasks": 120,
+  "test_tasks": 440,
+  "exact_fingerprints_unique": true,
+  "corpus_actions": 2883,
+  "corpus_rebuilt": true,
+  "evaluation_replays": 6720,
+  "successful_certificates": 5994,
+  "rl_episode_replays": 360,
+  "rl_transitions": 3458,
+  "training_updates_replayed": false,
+  "checkpoints": 6,
+  "aggregate_metrics_replayed": true,
+  "local_promotion": {
+    "11": {
+      "accepted": false,
+      "checks": {
+        "grid": {
+          "bc_resolved": 59,
+          "rl_resolved": 59,
+          "bc_actions": 453,
+          "rl_actions": 453,
+          "nonregression": true,
+          "strict_gain": false
+        },
+        "horn": {
+          "bc_resolved": 60,
+          "rl_resolved": 60,
+          "bc_actions": 661,
+          "rl_actions": 661,
+          "nonregression": true,
+          "strict_gain": false
+        }
+      },
+      "selected": "shared_bc"
+    },
+    "22": {
+      "accepted": false,
+      "checks": {
+        "grid": {
+          "bc_resolved": 59,
+          "rl_resolved": 59,
+          "bc_actions": 437,
+          "rl_actions": 437,
+          "nonregression": true,
+          "strict_gain": false
+        },
+        "horn": {
+          "bc_resolved": 60,
+          "rl_resolved": 60,
+          "bc_actions": 661,
+          "rl_actions": 661,
+          "nonregression": true,
+          "strict_gain": false
+        }
+      },
+      "selected": "shared_bc"
+    },
+    "33": {
+      "accepted": false,
+      "checks": {
+        "grid": {
+          "bc_resolved": 58,
+          "rl_resolved": 58,
+          "bc_actions": 483,
+          "rl_actions": 483,
+          "nonregression": true,
+          "strict_gain": false
+        },
+        "horn": {
+          "bc_resolved": 60,
+          "rl_resolved": 60,
+          "bc_actions": 661,
+          "rl_actions": 661,
+          "nonregression": true,
+          "strict_gain": false
+        }
+      },
+      "selected": "shared_bc"
+    }
+  }
+}

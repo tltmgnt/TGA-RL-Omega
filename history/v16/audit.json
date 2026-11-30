@@ -1,0 +1,11 @@
+{
+  "unique_graphs": 560,
+  "reference_labels": 560,
+  "trajectory_replays": 10800,
+  "successful_paths": 7624,
+  "optimal_search_certificates": 4884,
+  "edge_consistency_checks": 114285,
+  "online_trajectories": 1920,
+  "online_batch_mismatches": 0,
+  "validation_selected_replays": 3
+}

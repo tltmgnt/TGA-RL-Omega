@@ -1,0 +1,11 @@
+{
+  "unique_labeled_rule_systems": 440,
+  "oracle_labels_checked": 440,
+  "trajectory_replays": 4200,
+  "certificate_checks": 2508,
+  "aggregate_rows_checked": 42,
+  "promotion_decision_rows_recomputed_from_recorded_counts": 42,
+  "model_inference_replayed": false,
+  "lean_kernel_checked": false,
+  "independent_author": false
+}

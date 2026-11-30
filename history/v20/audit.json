@@ -1,0 +1,17 @@
+{
+  "aggregate_records": 35,
+  "certified_optimal": 34,
+  "dual_witnesses": 11120,
+  "evaluation_replays": 432,
+  "feasible_solutions": 432,
+  "limitations": "LP witnesses checked exactly with integers; evaluation replay uses saved LP solutions, not fresh LP calls. MILP reference labels re-solved, not independently formally certified. Training refitted and replayed.",
+  "primal_checks": 11120,
+  "promotion_recomputed": true,
+  "reference_bound_checks": 432,
+  "reference_labels_recomputed": 78,
+  "small_exhaustive_bound_checks": 240,
+  "small_exhaustive_instances": 12,
+  "tasks": 78,
+  "training_branch_decisions": 278,
+  "training_episodes_replayed": 36
+}

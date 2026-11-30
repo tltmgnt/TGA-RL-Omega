@@ -1,0 +1,22 @@
+{
+  "bootstrap_reproduced": true,
+  "comparison_trajectory_and_inference_replays": 1800,
+  "diagnostic_feature_replays": 415,
+  "diagnostic_models_refit": 6,
+  "eligible_counts": {
+    "fit": 132,
+    "test": 200,
+    "tune": 83
+  },
+  "heldout_probability_replays": 1200,
+  "limits": "No independent replication, training update replay, native TECT or Lean execution. Density-only post-hoc metric not replayed by this audit.",
+  "primary_trajectory_and_inference_replays": 1800,
+  "prior_mask_exclusions": 1460,
+  "split_counts": {
+    "fit": 200,
+    "test": 300,
+    "tune": 100
+  },
+  "status": "local_replay_passed",
+  "tasks": 600
+}

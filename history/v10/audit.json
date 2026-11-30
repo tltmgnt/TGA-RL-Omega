@@ -1,0 +1,17 @@
+{
+  "tasks": 460,
+  "prior_v09_fingerprints_checked": 400,
+  "reference_labels": 460,
+  "stored_evidence": 1241,
+  "discovered_schemas": 38,
+  "evaluations": 3600,
+  "certificates": 3196,
+  "macro_applications": 18803,
+  "indexed_equivalent_cases": 900,
+  "legacy_replays": 900,
+  "aggregate_records": 60,
+  "promotion_replayed": true,
+  "memory_rebuilt": true,
+  "source_revocation_checked": true,
+  "tamper_rejected": true
+}

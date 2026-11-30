@@ -1,0 +1,18 @@
+{
+  "aggregate_records": 56,
+  "brute_force_assignments": 73728,
+  "brute_force_instances": 18,
+  "brute_force_method_checks": 54,
+  "cap_rejections": 52,
+  "component_compositions_checked": 20,
+  "exact_dp_certificates": 290,
+  "feasible_schedules": 404,
+  "numeric_optimum_agreement": 104,
+  "online_feasible_schedules": 240,
+  "online_summary_checks": 4,
+  "order_work_checks": 342,
+  "router_refit": true,
+  "table_replays": 342,
+  "tasks": 114,
+  "validation_thresholds_reproduced": true
+}

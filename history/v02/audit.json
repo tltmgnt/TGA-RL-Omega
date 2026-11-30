@@ -1,0 +1,218 @@
+{
+  "verified_trajectories": 3000,
+  "unique_current_maps": 440,
+  "fresh_heldout_maps": 260,
+  "groups": {
+    "11/random/test": {
+      "tasks": 100,
+      "wins": 1,
+      "repeated_state_failures": 99,
+      "steps": 4954,
+      "collisions": 3258
+    },
+    "11/random/ood": {
+      "tasks": 100,
+      "wins": 0,
+      "repeated_state_failures": 100,
+      "steps": 5000,
+      "collisions": 3885
+    },
+    "11/sequence_pretraining/test": {
+      "tasks": 100,
+      "wins": 8,
+      "repeated_state_failures": 92,
+      "steps": 4642,
+      "collisions": 3586
+    },
+    "11/sequence_pretraining/ood": {
+      "tasks": 100,
+      "wins": 6,
+      "repeated_state_failures": 94,
+      "steps": 4731,
+      "collisions": 4402
+    },
+    "11/pretrained_rl/test": {
+      "tasks": 100,
+      "wins": 5,
+      "repeated_state_failures": 95,
+      "steps": 4775,
+      "collisions": 3685
+    },
+    "11/pretrained_rl/ood": {
+      "tasks": 100,
+      "wins": 3,
+      "repeated_state_failures": 97,
+      "steps": 4868,
+      "collisions": 4319
+    },
+    "11/pretrained_shaped_rl/test": {
+      "tasks": 100,
+      "wins": 12,
+      "repeated_state_failures": 88,
+      "steps": 4466,
+      "collisions": 3215
+    },
+    "11/pretrained_shaped_rl/ood": {
+      "tasks": 100,
+      "wins": 4,
+      "repeated_state_failures": 96,
+      "steps": 4822,
+      "collisions": 4250
+    },
+    "11/pretrained_shaped_retention/test": {
+      "tasks": 100,
+      "wins": 8,
+      "repeated_state_failures": 92,
+      "steps": 4642,
+      "collisions": 3352
+    },
+    "11/pretrained_shaped_retention/ood": {
+      "tasks": 100,
+      "wins": 5,
+      "repeated_state_failures": 95,
+      "steps": 4779,
+      "collisions": 4300
+    },
+    "22/random/test": {
+      "tasks": 100,
+      "wins": 3,
+      "repeated_state_failures": 97,
+      "steps": 4866,
+      "collisions": 4023
+    },
+    "22/random/ood": {
+      "tasks": 100,
+      "wins": 1,
+      "repeated_state_failures": 99,
+      "steps": 4954,
+      "collisions": 4014
+    },
+    "22/sequence_pretraining/test": {
+      "tasks": 100,
+      "wins": 5,
+      "repeated_state_failures": 95,
+      "steps": 4778,
+      "collisions": 4116
+    },
+    "22/sequence_pretraining/ood": {
+      "tasks": 100,
+      "wins": 2,
+      "repeated_state_failures": 98,
+      "steps": 4910,
+      "collisions": 4410
+    },
+    "22/pretrained_rl/test": {
+      "tasks": 100,
+      "wins": 4,
+      "repeated_state_failures": 96,
+      "steps": 4821,
+      "collisions": 3928
+    },
+    "22/pretrained_rl/ood": {
+      "tasks": 100,
+      "wins": 1,
+      "repeated_state_failures": 99,
+      "steps": 4956,
+      "collisions": 4234
+    },
+    "22/pretrained_shaped_rl/test": {
+      "tasks": 100,
+      "wins": 6,
+      "repeated_state_failures": 94,
+      "steps": 4736,
+      "collisions": 3786
+    },
+    "22/pretrained_shaped_rl/ood": {
+      "tasks": 100,
+      "wins": 3,
+      "repeated_state_failures": 97,
+      "steps": 4863,
+      "collisions": 4161
+    },
+    "22/pretrained_shaped_retention/test": {
+      "tasks": 100,
+      "wins": 5,
+      "repeated_state_failures": 95,
+      "steps": 4778,
+      "collisions": 3877
+    },
+    "22/pretrained_shaped_retention/ood": {
+      "tasks": 100,
+      "wins": 3,
+      "repeated_state_failures": 97,
+      "steps": 4864,
+      "collisions": 4377
+    },
+    "33/random/test": {
+      "tasks": 100,
+      "wins": 2,
+      "repeated_state_failures": 98,
+      "steps": 4908,
+      "collisions": 4760
+    },
+    "33/random/ood": {
+      "tasks": 100,
+      "wins": 1,
+      "repeated_state_failures": 99,
+      "steps": 4956,
+      "collisions": 4812
+    },
+    "33/sequence_pretraining/test": {
+      "tasks": 100,
+      "wins": 11,
+      "repeated_state_failures": 89,
+      "steps": 4507,
+      "collisions": 3675
+    },
+    "33/sequence_pretraining/ood": {
+      "tasks": 100,
+      "wins": 8,
+      "repeated_state_failures": 92,
+      "steps": 4640,
+      "collisions": 4161
+    },
+    "33/pretrained_rl/test": {
+      "tasks": 100,
+      "wins": 8,
+      "repeated_state_failures": 92,
+      "steps": 4650,
+      "collisions": 3826
+    },
+    "33/pretrained_rl/ood": {
+      "tasks": 100,
+      "wins": 3,
+      "repeated_state_failures": 97,
+      "steps": 4864,
+      "collisions": 4144
+    },
+    "33/pretrained_shaped_rl/test": {
+      "tasks": 100,
+      "wins": 12,
+      "repeated_state_failures": 88,
+      "steps": 4471,
+      "collisions": 3493
+    },
+    "33/pretrained_shaped_rl/ood": {
+      "tasks": 100,
+      "wins": 6,
+      "repeated_state_failures": 94,
+      "steps": 4731,
+      "collisions": 4011
+    },
+    "33/pretrained_shaped_retention/test": {
+      "tasks": 100,
+      "wins": 13,
+      "repeated_state_failures": 87,
+      "steps": 4418,
+      "collisions": 3543
+    },
+    "33/pretrained_shaped_retention/ood": {
+      "tasks": 100,
+      "wins": 7,
+      "repeated_state_failures": 93,
+      "steps": 4685,
+      "collisions": 4154
+    }
+  },
+  "status": "PASS"
+}

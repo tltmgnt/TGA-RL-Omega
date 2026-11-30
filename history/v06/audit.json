@@ -1,0 +1,15 @@
+{
+  "unique_fingerprints": 460,
+  "reference_labels_checked": 460,
+  "trajectory_replays": 9000,
+  "result_rows_checked": 90,
+  "certificates_checked": 4259,
+  "status_counts": {
+    "proved": 2258,
+    "refuted": 2001,
+    "unknown": 4741
+  },
+  "cache_hits": 9220,
+  "cycle_cuts": 10995,
+  "lean_kernel_checked": false
+}

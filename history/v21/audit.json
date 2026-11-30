@@ -1,0 +1,19 @@
+{
+  "aggregate_records": 56,
+  "analytic_optimal_certificates": 720,
+  "candidate_evaluations_replayed": 52416,
+  "feasible_schedules": 1638,
+  "limits": "MILP solver statuses are recorded not independently re-solved; exact rational LP witnesses and feasibility independently checked in code; timing not reproduced by replay.",
+  "lp_threshold_replayed": true,
+  "milp_feasible_schedules_checked": 54,
+  "milp_status_zero_records_checked": 43,
+  "passed": true,
+  "promotion_replayed": true,
+  "rational_dual_witnesses": 78,
+  "replayed_outcomes": 1638,
+  "small_exhaustive_problems": 12,
+  "small_exhaustive_schedules": 1080,
+  "tasks": 126,
+  "training_decisions": 13392,
+  "training_episodes": 432
+}

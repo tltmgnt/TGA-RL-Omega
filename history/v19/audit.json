@@ -1,0 +1,15 @@
+{
+  "aggregate_records": 70,
+  "bound_sandwich_checks": 4500,
+  "brute_force_bound_checks": 960,
+  "brute_force_tasks": 24,
+  "certified_optimal": 1284,
+  "feasible_incumbents": 4500,
+  "milp_reference_rechecks": 250,
+  "observed_optimal": 2367,
+  "promotion_reproduced": true,
+  "tasks": 250,
+  "training_branch_decisions": 15268,
+  "training_episode_replays": 360,
+  "trajectory_replays": 4500
+}

@@ -1,0 +1,12 @@
+{
+  "graphs": 240,
+  "prior_fingerprints": 880,
+  "partial_distance_checks": 116736,
+  "trace_replays": 10800,
+  "successful_paths": 6672,
+  "optimal_search_paths": 3708,
+  "multiquery_paths_checked": 3072,
+  "multiquery_successes": 2770,
+  "aggregate_records": 180,
+  "scope": "same-code checkpoint replay; independent-in-code synchronous distance relaxation; multiquery certificate checks, not full timing replay"
+}

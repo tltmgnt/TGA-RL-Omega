@@ -1,0 +1,1691 @@
+{
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "arms": [
+    "baseline",
+    "uniform",
+    "dagger",
+    "adaptive",
+    "promoted"
+  ],
+  "rounds": 3,
+  "updates_per_round": 12,
+  "labels_per_round": 384,
+  "training": [
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 9,
+      "unique_labels": 384,
+      "seed": 11,
+      "arm": "uniform",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.4171011870106061
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 5,
+      "unique_labels": 384,
+      "seed": 11,
+      "arm": "uniform",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.37645460416873294
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 7,
+      "unique_labels": 384,
+      "seed": 11,
+      "arm": "uniform",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.39175207664569217
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 9,
+      "unique_labels": 237,
+      "seed": 11,
+      "arm": "dagger",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.3654358188311259
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 6,
+      "unique_labels": 222,
+      "seed": 11,
+      "arm": "dagger",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.3504537343978882
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 9,
+      "unique_labels": 219,
+      "seed": 11,
+      "arm": "dagger",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.3872191036740939
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 12,
+      "failed_selected": 10,
+      "unique_labels": 231,
+      "seed": 11,
+      "arm": "adaptive",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.413358211517334
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 12,
+      "unique_labels": 221,
+      "seed": 11,
+      "arm": "adaptive",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.3463694378733635
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 36,
+      "failed_selected": 10,
+      "unique_labels": 224,
+      "seed": 11,
+      "arm": "adaptive",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.30950359130899113
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 6,
+      "unique_labels": 384,
+      "seed": 22,
+      "arm": "uniform",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.3719111333290736
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 5,
+      "unique_labels": 384,
+      "seed": 22,
+      "arm": "uniform",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.39346082260211307
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 7,
+      "unique_labels": 384,
+      "seed": 22,
+      "arm": "uniform",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.37968507160743076
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 6,
+      "unique_labels": 237,
+      "seed": 22,
+      "arm": "dagger",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.39279980957508087
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 9,
+      "unique_labels": 239,
+      "seed": 22,
+      "arm": "dagger",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.38280971844991046
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 6,
+      "unique_labels": 235,
+      "seed": 22,
+      "arm": "dagger",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.3545234464108944
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 12,
+      "failed_selected": 8,
+      "unique_labels": 215,
+      "seed": 22,
+      "arm": "adaptive",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.4117989738782247
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 19,
+      "unique_labels": 191,
+      "seed": 22,
+      "arm": "adaptive",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.33593253418803215
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 36,
+      "failed_selected": 17,
+      "unique_labels": 218,
+      "seed": 22,
+      "arm": "adaptive",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.428093542655309
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 4,
+      "unique_labels": 384,
+      "seed": 33,
+      "arm": "uniform",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.33154626687367755
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 7,
+      "unique_labels": 384,
+      "seed": 33,
+      "arm": "uniform",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.38004717727502185
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 6,
+      "unique_labels": 384,
+      "seed": 33,
+      "arm": "uniform",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.43916968752940494
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 4,
+      "unique_labels": 233,
+      "seed": 33,
+      "arm": "dagger",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.3410840493937333
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 4,
+      "unique_labels": 222,
+      "seed": 33,
+      "arm": "dagger",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.3389343110223611
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 5,
+      "unique_labels": 234,
+      "seed": 33,
+      "arm": "dagger",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.33499544113874435
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 12,
+      "failed_selected": 7,
+      "unique_labels": 249,
+      "seed": 33,
+      "arm": "adaptive",
+      "round": 1,
+      "pool": 384,
+      "loss": 0.3421108511586984
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 24,
+      "failed_selected": 12,
+      "unique_labels": 216,
+      "seed": 33,
+      "arm": "adaptive",
+      "round": 2,
+      "pool": 768,
+      "loss": 0.3733028471469879
+    },
+    {
+      "queried_labels": 384,
+      "selected_maps": 48,
+      "hard_maps": 36,
+      "failed_selected": 17,
+      "unique_labels": 213,
+      "seed": 33,
+      "arm": "adaptive",
+      "round": 3,
+      "pool": 1152,
+      "loss": 0.40095624700188637
+    }
+  ],
+  "gates": [
+    {
+      "seed": 11,
+      "candidate": "adaptive_1",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 54,
+          "success_rate": 0.9,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9943977591036415,
+          "spl": 0.8452380952380952
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 55,
+          "success_rate": 0.9166666666666666,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9954545454545455,
+          "spl": 0.9125
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 48,
+          "success_rate": 0.8,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9940476190476191,
+          "spl": 0.7952380952380953
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 11,
+      "candidate": "adaptive_2",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 54,
+          "success_rate": 0.9,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9943977591036415,
+          "spl": 0.8452380952380952
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 59,
+          "success_rate": 0.9833333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9973924380704041,
+          "spl": 0.9807692307692307
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9967320261437909,
+          "spl": 0.8472222222222222
+        }
+      },
+      "accepted": true
+    },
+    {
+      "seed": 11,
+      "candidate": "adaptive_3",
+      "incumbent": "adaptive_2",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 59,
+          "success_rate": 0.9833333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9973924380704041,
+          "spl": 0.9807692307692307
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9967320261437909,
+          "spl": 0.8472222222222222
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 59,
+          "success_rate": 0.9833333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9763136110593738,
+          "spl": 0.9600417175417175
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 49,
+          "success_rate": 0.8166666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.8166666666666667
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 22,
+      "candidate": "adaptive_1",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 54,
+          "success_rate": 0.9,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9945054945054945,
+          "spl": 0.861904761904762
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 56,
+          "success_rate": 0.9333333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9924603174603175,
+          "spl": 0.9262962962962964
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9829598506069094,
+          "spl": 0.835515873015873
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 22,
+      "candidate": "adaptive_2",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 54,
+          "success_rate": 0.9,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9945054945054945,
+          "spl": 0.861904761904762
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 58,
+          "success_rate": 0.9666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9961685823754789,
+          "spl": 0.962962962962963
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 50,
+          "success_rate": 0.8333333333333334,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9876190476190476,
+          "spl": 0.823015873015873
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 22,
+      "candidate": "adaptive_3",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 54,
+          "success_rate": 0.9,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9945054945054945,
+          "spl": 0.861904761904762
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 59,
+          "success_rate": 0.9833333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9898305084745763,
+          "spl": 0.9733333333333333
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.8666666666666667
+        }
+      },
+      "accepted": true
+    },
+    {
+      "seed": 33,
+      "candidate": "adaptive_1",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 58,
+          "success_rate": 0.9666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9666666666666667
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9967948717948718,
+          "spl": 0.8638888888888889
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 59,
+          "success_rate": 0.9833333333333333,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.991713747645951,
+          "spl": 0.9751851851851853
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9934640522875817,
+          "spl": 0.8444444444444446
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 33,
+      "candidate": "adaptive_2",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 58,
+          "success_rate": 0.9666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9666666666666667
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9967948717948718,
+          "spl": 0.8638888888888889
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 58,
+          "success_rate": 0.9666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9935160624815798,
+          "spl": 0.9603988603988605
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 51,
+          "success_rate": 0.85,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9947712418300654,
+          "spl": 0.8455555555555556
+        }
+      },
+      "accepted": false
+    },
+    {
+      "seed": 33,
+      "candidate": "adaptive_3",
+      "incumbent": "baseline",
+      "old": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 58,
+          "success_rate": 0.9666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 1.0,
+          "spl": 0.9666666666666667
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9967948717948718,
+          "spl": 0.8638888888888889
+        }
+      },
+      "new": {
+        "val_easy": {
+          "tasks": 60,
+          "successes": 57,
+          "success_rate": 0.95,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9941520467836257,
+          "spl": 0.9444444444444444
+        },
+        "val_hard": {
+          "tasks": 60,
+          "successes": 52,
+          "success_rate": 0.8666666666666667,
+          "collision_rate": 0.0,
+          "mean_expanded": 0,
+          "search_found_rate": 0,
+          "mean_success_efficiency": 0.9919871794871795,
+          "spl": 0.8597222222222223
+        }
+      },
+      "accepted": false
+    }
+  ],
+  "runs": [
+    {
+      "tasks": 60,
+      "successes": 54,
+      "success_rate": 0.9,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.9,
+      "seed": 11,
+      "arm": "baseline",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 51,
+      "success_rate": 0.85,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9943977591036415,
+      "spl": 0.8452380952380952,
+      "seed": 11,
+      "arm": "baseline",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 94,
+      "success_rate": 0.94,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.94,
+      "seed": 11,
+      "arm": "baseline",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 82,
+      "success_rate": 0.82,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9977827050997783,
+      "spl": 0.8181818181818181,
+      "seed": 11,
+      "arm": "baseline",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 57,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.95,
+      "seed": 11,
+      "arm": "uniform",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 51,
+      "success_rate": 0.85,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9967320261437909,
+      "spl": 0.8472222222222222,
+      "seed": 11,
+      "arm": "uniform",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 96,
+      "success_rate": 0.96,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.96,
+      "seed": 11,
+      "arm": "uniform",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 83,
+      "success_rate": 0.83,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.83,
+      "seed": 11,
+      "arm": "uniform",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 56,
+      "success_rate": 0.9333333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9932844932844933,
+      "spl": 0.9270655270655271,
+      "seed": 11,
+      "arm": "dagger",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 51,
+      "success_rate": 0.85,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9891690009337069,
+      "spl": 0.8407936507936509,
+      "seed": 11,
+      "arm": "dagger",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 92,
+      "success_rate": 0.92,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.92,
+      "seed": 11,
+      "arm": "dagger",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 83,
+      "success_rate": 0.83,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.83,
+      "seed": 11,
+      "arm": "dagger",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9763136110593738,
+      "spl": 0.9600417175417175,
+      "seed": 11,
+      "arm": "adaptive",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 49,
+      "success_rate": 0.8166666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.8166666666666667,
+      "seed": 11,
+      "arm": "adaptive",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 91,
+      "success_rate": 0.91,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9935897435897436,
+      "spl": 0.9041666666666666,
+      "seed": 11,
+      "arm": "adaptive",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 83,
+      "success_rate": 0.83,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9946452476572959,
+      "spl": 0.8255555555555556,
+      "seed": 11,
+      "arm": "adaptive",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9973924380704041,
+      "spl": 0.9807692307692307,
+      "seed": 11,
+      "arm": "promoted",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 51,
+      "success_rate": 0.85,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9967320261437909,
+      "spl": 0.8472222222222222,
+      "seed": 11,
+      "arm": "promoted",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 95,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9915204678362574,
+      "spl": 0.9419444444444445,
+      "seed": 11,
+      "arm": "promoted",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 83,
+      "success_rate": 0.83,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9973226238286479,
+      "spl": 0.8277777777777777,
+      "seed": 11,
+      "arm": "promoted",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 54,
+      "success_rate": 0.9,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.9,
+      "seed": 22,
+      "arm": "baseline",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9945054945054945,
+      "spl": 0.861904761904762,
+      "seed": 22,
+      "arm": "baseline",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 95,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9947368421052631,
+      "spl": 0.945,
+      "seed": 22,
+      "arm": "baseline",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 84,
+      "success_rate": 0.84,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.84,
+      "seed": 22,
+      "arm": "baseline",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 57,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.95,
+      "seed": 22,
+      "arm": "uniform",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 50,
+      "success_rate": 0.8333333333333334,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9966666666666667,
+      "spl": 0.8305555555555556,
+      "seed": 22,
+      "arm": "uniform",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 90,
+      "success_rate": 0.9,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9977777777777778,
+      "spl": 0.898,
+      "seed": 22,
+      "arm": "uniform",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 84,
+      "success_rate": 0.84,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.84,
+      "seed": 22,
+      "arm": "uniform",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 58,
+      "success_rate": 0.9666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9961685823754789,
+      "spl": 0.962962962962963,
+      "seed": 22,
+      "arm": "dagger",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9900641025641026,
+      "spl": 0.8580555555555556,
+      "seed": 22,
+      "arm": "dagger",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 91,
+      "success_rate": 0.91,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9867870225013082,
+      "spl": 0.8979761904761904,
+      "seed": 22,
+      "arm": "dagger",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 84,
+      "success_rate": 0.84,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.994973544973545,
+      "spl": 0.8357777777777778,
+      "seed": 22,
+      "arm": "dagger",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9898305084745763,
+      "spl": 0.9733333333333333,
+      "seed": 22,
+      "arm": "adaptive",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.8666666666666667,
+      "seed": 22,
+      "arm": "adaptive",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 93,
+      "success_rate": 0.93,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.988863287250384,
+      "spl": 0.9196428571428572,
+      "seed": 22,
+      "arm": "adaptive",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 82,
+      "success_rate": 0.82,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9969512195121951,
+      "spl": 0.8175,
+      "seed": 22,
+      "arm": "adaptive",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9898305084745763,
+      "spl": 0.9733333333333333,
+      "seed": 22,
+      "arm": "promoted",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.8666666666666667,
+      "seed": 22,
+      "arm": "promoted",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 93,
+      "success_rate": 0.93,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.988863287250384,
+      "spl": 0.9196428571428572,
+      "seed": 22,
+      "arm": "promoted",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 82,
+      "success_rate": 0.82,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9969512195121951,
+      "spl": 0.8175,
+      "seed": 22,
+      "arm": "promoted",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 58,
+      "success_rate": 0.9666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.9666666666666667,
+      "seed": 33,
+      "arm": "baseline",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9967948717948718,
+      "spl": 0.8638888888888889,
+      "seed": 33,
+      "arm": "baseline",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 93,
+      "success_rate": 0.93,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9973118279569892,
+      "spl": 0.9275,
+      "seed": 33,
+      "arm": "baseline",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 86,
+      "success_rate": 0.86,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.86,
+      "seed": 33,
+      "arm": "baseline",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9919962335216572,
+      "spl": 0.975462962962963,
+      "seed": 33,
+      "arm": "uniform",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 50,
+      "success_rate": 0.8333333333333334,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.995,
+      "spl": 0.8291666666666667,
+      "seed": 33,
+      "arm": "uniform",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 91,
+      "success_rate": 0.91,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9944182801325658,
+      "spl": 0.9049206349206349,
+      "seed": 33,
+      "arm": "uniform",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 84,
+      "success_rate": 0.84,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.84,
+      "seed": 33,
+      "arm": "uniform",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 59,
+      "success_rate": 0.9833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.9833333333333333,
+      "seed": 33,
+      "arm": "dagger",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 53,
+      "success_rate": 0.8833333333333333,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9930817610062893,
+      "spl": 0.8772222222222222,
+      "seed": 33,
+      "arm": "dagger",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 94,
+      "success_rate": 0.94,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9925278622087133,
+      "spl": 0.9329761904761905,
+      "seed": 33,
+      "arm": "dagger",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 86,
+      "success_rate": 0.86,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.86,
+      "seed": 33,
+      "arm": "dagger",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 57,
+      "success_rate": 0.95,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9941520467836257,
+      "spl": 0.9444444444444444,
+      "seed": 33,
+      "arm": "adaptive",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9919871794871795,
+      "spl": 0.8597222222222223,
+      "seed": 33,
+      "arm": "adaptive",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 93,
+      "success_rate": 0.93,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.992447516641065,
+      "spl": 0.9229761904761905,
+      "seed": 33,
+      "arm": "adaptive",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 79,
+      "success_rate": 0.79,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9917210075437923,
+      "spl": 0.783459595959596,
+      "seed": 33,
+      "arm": "adaptive",
+      "split": "test_hard"
+    },
+    {
+      "tasks": 60,
+      "successes": 58,
+      "success_rate": 0.9666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.9666666666666667,
+      "seed": 33,
+      "arm": "promoted",
+      "split": "val_easy"
+    },
+    {
+      "tasks": 60,
+      "successes": 52,
+      "success_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9967948717948718,
+      "spl": 0.8638888888888889,
+      "seed": 33,
+      "arm": "promoted",
+      "split": "val_hard"
+    },
+    {
+      "tasks": 100,
+      "successes": 93,
+      "success_rate": 0.93,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 0.9973118279569892,
+      "spl": 0.9275,
+      "seed": 33,
+      "arm": "promoted",
+      "split": "test_easy"
+    },
+    {
+      "tasks": 100,
+      "successes": 86,
+      "success_rate": 0.86,
+      "collision_rate": 0.0,
+      "mean_expanded": 0,
+      "search_found_rate": 0,
+      "mean_success_efficiency": 1.0,
+      "spl": 0.86,
+      "seed": 33,
+      "arm": "promoted",
+      "split": "test_hard"
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "val_easy": {
+        "success_rate": 0.9222222222222223,
+        "spl": 0.9222222222222223,
+        "collision_rate": 0.0
+      },
+      "val_hard": {
+        "success_rate": 0.8611111111111112,
+        "spl": 0.857010582010582,
+        "collision_rate": 0.0
+      },
+      "test_easy": {
+        "success_rate": 0.94,
+        "spl": 0.9375,
+        "collision_rate": 0.0
+      },
+      "test_hard": {
+        "success_rate": 0.84,
+        "spl": 0.8393939393939394,
+        "collision_rate": 0.0
+      }
+    },
+    "uniform": {
+      "val_easy": {
+        "success_rate": 0.961111111111111,
+        "spl": 0.9584876543209876,
+        "collision_rate": 0.0
+      },
+      "val_hard": {
+        "success_rate": 0.8388888888888889,
+        "spl": 0.8356481481481481,
+        "collision_rate": 0.0
+      },
+      "test_easy": {
+        "success_rate": 0.9233333333333333,
+        "spl": 0.920973544973545,
+        "collision_rate": 0.0
+      },
+      "test_hard": {
+        "success_rate": 0.8366666666666667,
+        "spl": 0.8366666666666667,
+        "collision_rate": 0.0
+      }
+    },
+    "dagger": {
+      "val_easy": {
+        "success_rate": 0.9611111111111111,
+        "spl": 0.9577872744539412,
+        "collision_rate": 0.0
+      },
+      "val_hard": {
+        "success_rate": 0.8666666666666667,
+        "spl": 0.8586904761904762,
+        "collision_rate": 0.0
+      },
+      "test_easy": {
+        "success_rate": 0.9233333333333333,
+        "spl": 0.916984126984127,
+        "collision_rate": 0.0
+      },
+      "test_hard": {
+        "success_rate": 0.8433333333333333,
+        "spl": 0.841925925925926,
+        "collision_rate": 0.0
+      }
+    },
+    "adaptive": {
+      "val_easy": {
+        "success_rate": 0.9722222222222222,
+        "spl": 0.9592731651064984,
+        "collision_rate": 0.0
+      },
+      "val_hard": {
+        "success_rate": 0.85,
+        "spl": 0.8476851851851852,
+        "collision_rate": 0.0
+      },
+      "test_easy": {
+        "success_rate": 0.9233333333333333,
+        "spl": 0.9155952380952381,
+        "collision_rate": 0.0
+      },
+      "test_hard": {
+        "success_rate": 0.8133333333333334,
+        "spl": 0.8088383838383839,
+        "collision_rate": 0.0
+      }
+    },
+    "promoted": {
+      "val_easy": {
+        "success_rate": 0.9777777777777777,
+        "spl": 0.9735897435897436,
+        "collision_rate": 0.0
+      },
+      "val_hard": {
+        "success_rate": 0.8611111111111112,
+        "spl": 0.8592592592592593,
+        "collision_rate": 0.0
+      },
+      "test_easy": {
+        "success_rate": 0.9366666666666666,
+        "spl": 0.9296957671957672,
+        "collision_rate": 0.0
+      },
+      "test_hard": {
+        "success_rate": 0.8366666666666667,
+        "spl": 0.8350925925925926,
+        "collision_rate": 0.0
+      }
+    }
+  },
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5"
+}

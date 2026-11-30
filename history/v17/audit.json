@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "unique_graphs": 320,
+  "excluded_graphs": 560,
+  "halting_gates": 9,
+  "admissibility_nodes": 92160,
+  "edge_checks": 151920,
+  "successful_routes": 8442,
+  "replays": 14400,
+  "optimal_routes": 4549,
+  "aggregate_records": 150
+}

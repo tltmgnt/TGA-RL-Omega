@@ -1,0 +1,165 @@
+{
+  "as_of": "2026-11-30T22:00:00Z",
+  "operations": [
+    {
+      "actor": "author",
+      "data": {
+        "assurance_scope": "Local synthetic job-shop research only; no external or operational assurance",
+        "confidence": 0.5,
+        "id": "schedule-audit",
+        "provenance": [
+          "audit.json:sha256:83ed296a442307e10248a8dda041a9806e2b31b5597f67c5c127ddfd853c9a90"
+        ],
+        "statement": "Local schedule replay and rational lower-bound checks passed."
+      },
+      "op": "register"
+    },
+    {
+      "actor": "author",
+      "data": {
+        "assurance_scope": "Local synthetic job-shop research only; no external or operational assurance",
+        "confidence": 0.5,
+        "id": "portfolio-gate",
+        "provenance": [
+          "promotion.json:sha256:ae87501c0eb8024aba211e072305566dfbd4a9310c09803c504da7f65075e6f6"
+        ],
+        "statement": "Local validation gate rejected the learned portfolio."
+      },
+      "op": "register"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "relation": "depends_on",
+        "source": "schedule-audit",
+        "target": "portfolio-gate"
+      },
+      "op": "relation"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "schedule-audit",
+        "claim_version": 1,
+        "content_base64": "ewogICJhZ2dyZWdhdGVfcmVjb3JkcyI6IDU2LAogICJhbmFseXRpY19vcHRpbWFsX2NlcnRpZmljYXRlcyI6IDcyMCwKICAiY2FuZGlkYXRlX2V2YWx1YXRpb25zX3JlcGxheWVkIjogNTI0MTYsCiAgImZlYXNpYmxlX3NjaGVkdWxlcyI6IDE2MzgsCiAgImxpbWl0cyI6ICJNSUxQIHNvbHZlciBzdGF0dXNlcyBhcmUgcmVjb3JkZWQgbm90IGluZGVwZW5kZW50bHkgcmUtc29sdmVkOyBleGFjdCByYXRpb25hbCBMUCB3aXRuZXNzZXMgYW5kIGZlYXNpYmlsaXR5IGluZGVwZW5kZW50bHkgY2hlY2tlZCBpbiBjb2RlOyB0aW1pbmcgbm90IHJlcHJvZHVjZWQgYnkgcmVwbGF5LiIsCiAgImxwX3RocmVzaG9sZF9yZXBsYXllZCI6IHRydWUsCiAgIm1pbHBfZmVhc2libGVfc2NoZWR1bGVzX2NoZWNrZWQiOiA1NCwKICAibWlscF9zdGF0dXNfemVyb19yZWNvcmRzX2NoZWNrZWQiOiA0MywKICAicGFzc2VkIjogdHJ1ZSwKICAicHJvbW90aW9uX3JlcGxheWVkIjogdHJ1ZSwKICAicmF0aW9uYWxfZHVhbF93aXRuZXNzZXMiOiA3OCwKICAicmVwbGF5ZWRfb3V0Y29tZXMiOiAxNjM4LAogICJzbWFsbF9leGhhdXN0aXZlX3Byb2JsZW1zIjogMTIsCiAgInNtYWxsX2V4aGF1c3RpdmVfc2NoZWR1bGVzIjogMTA4MCwKICAidGFza3MiOiAxMjYsCiAgInRyYWluaW5nX2RlY2lzaW9ucyI6IDEzMzkyLAogICJ0cmFpbmluZ19lcGlzb2RlcyI6IDQzMgp9Cg==",
+        "expires_at": "2026-12-30T22:00:00Z",
+        "group": "same-study",
+        "id": "schedule-audit-local",
+        "independence": 0.5,
+        "kind": "validation",
+        "method": "tga-schedule-replay-v1",
+        "observed_at": "2026-11-30T22:00:00Z",
+        "quality": 1,
+        "reliability": 1,
+        "result": "PASS",
+        "run_id": "v21-local",
+        "sha256": "83ed296a442307e10248a8dda041a9806e2b31b5597f67c5c127ddfd853c9a90",
+        "source": "TGA v2.1 same-study replay",
+        "weight": 1
+      },
+      "op": "evidence"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "schedule-audit",
+        "target": "SUPPORTED"
+      },
+      "op": "transition"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "schedule-audit",
+        "target": "ADVERSARIAL_TEST"
+      },
+      "op": "transition"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "schedule-audit",
+        "target": "REPRODUCED"
+      },
+      "op": "transition"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "portfolio-gate",
+        "claim_version": 1,
+        "content_base64": "ewogICJjcml0ZXJpYSI6IHsKICAgICJib3R0bGVuZWNrIjogewogICAgICAiZ2FwIjogdHJ1ZSwKICAgICAgImxhdGVuY3kiOiBmYWxzZSwKICAgICAgIm1ha2VzcGFuIjogdHJ1ZQogICAgfSwKICAgICJmbG93IjogewogICAgICAiZ2FwIjogZmFsc2UsCiAgICAgICJsYXRlbmN5IjogdHJ1ZSwKICAgICAgIm1ha2VzcGFuIjogZmFsc2UKICAgIH0sCiAgICAicmFuZG9tIjogewogICAgICAiZ2FwIjogdHJ1ZSwKICAgICAgImxhdGVuY3kiOiB0cnVlLAogICAgICAibWFrZXNwYW4iOiB0cnVlCiAgICB9CiAgfSwKICAiaW5jdW1iZW50IjogInJvdW5kX3JvYmluIiwKICAicHJvbW90ZSI6IGZhbHNlCn0K",
+        "expires_at": "2026-12-30T22:00:00Z",
+        "group": "same-study",
+        "id": "portfolio-gate-local",
+        "independence": 0.5,
+        "kind": "validation",
+        "method": "tga-schedule-replay-v1",
+        "observed_at": "2026-11-30T22:00:00Z",
+        "quality": 1,
+        "reliability": 1,
+        "result": "PASS",
+        "run_id": "v21-local",
+        "sha256": "ae87501c0eb8024aba211e072305566dfbd4a9310c09803c504da7f65075e6f6",
+        "source": "TGA v2.1 same-study replay",
+        "weight": 1
+      },
+      "op": "evidence"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "portfolio-gate",
+        "target": "SUPPORTED"
+      },
+      "op": "transition"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "portfolio-gate",
+        "target": "ADVERSARIAL_TEST"
+      },
+      "op": "transition"
+    },
+    {
+      "actor": "validator",
+      "data": {
+        "claim": "portfolio-gate",
+        "target": "REPRODUCED"
+      },
+      "op": "transition"
+    }
+  ],
+  "policy": {
+    "actors": {
+      "adversary": [
+        "adversary"
+      ],
+      "author": [
+        "author"
+      ],
+      "reproducer": [
+        "reproducer"
+      ],
+      "reviewer": [
+        "reviewer"
+      ],
+      "validator": [
+        "validator"
+      ]
+    },
+    "epsilon": 0.1,
+    "minimum_density": 0.15,
+    "minimum_groups": 1,
+    "required_attacks": [
+      "source_poisoning",
+      "contradiction_injection",
+      "assumption_violation"
+    ],
+    "required_validations": [
+      "tga-schedule-replay-v1"
+    ]
+  },
+  "schema_version": 1
+}

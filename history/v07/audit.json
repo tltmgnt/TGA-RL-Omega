@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "unique_tasks": 640,
+  "independent_reference_labels": 640,
+  "scc_pair_checks": 2767296,
+  "training_episodes_replayed": 720,
+  "evaluation_trajectories_replayed": 16800,
+  "certificates_checked": 13983,
+  "aggregate_records_recomputed": 168
+}

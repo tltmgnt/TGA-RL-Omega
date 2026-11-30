@@ -1,0 +1,18 @@
+{
+  "cliques_checked": 282639,
+  "enumerated_assignments": 147456,
+  "exact_certificates": 31,
+  "exhaustive_bound_checks": 144,
+  "feasible_certificates": 669,
+  "fixed_replays": 297,
+  "frontier_nodes": 8553,
+  "integer_dual_witnesses": 2026,
+  "mini_replays": 1969,
+  "numeric_optimum_interval_checks": 261,
+  "passed": true,
+  "prior_fingerprints": 198,
+  "timed_frontier_replays": 336,
+  "training_episodes": 36,
+  "training_nodes": 563,
+  "unique_tasks": 45
+}

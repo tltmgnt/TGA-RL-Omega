@@ -1,0 +1,62 @@
+{
+  "tasks": 480,
+  "excluded_masks": 3140,
+  "evaluation_replays": 13280,
+  "successful_certificates": 8533,
+  "rl_episodes": 1152,
+  "rl_transitions": 11380,
+  "validation_gates": 3,
+  "aggregate_records": 234,
+  "comparisons_large_maps": {
+    "variable12_vs_frozen12": {
+      "difference": 0.2916666666666667,
+      "map_bootstrap_95": [
+        0.22500000000000003,
+        0.36111111111111105
+      ]
+    },
+    "variable12_vs_fixed_train12": {
+      "difference": 0.2694444444444445,
+      "map_bootstrap_95": [
+        0.2027777777777778,
+        0.33340277777777744
+      ]
+    },
+    "variable12_vs_fixed_train6": {
+      "difference": 0.058333333333333334,
+      "map_bootstrap_95": [
+        0.025,
+        0.09444444444444446
+      ]
+    },
+    "shaped12_vs_sparse12": {
+      "difference": 0.027777777777777776,
+      "map_bootstrap_95": [
+        -0.013888888888888888,
+        0.06944444444444443
+      ]
+    },
+    "balanced12_vs_variable12": {
+      "difference": -0.005555555555555556,
+      "map_bootstrap_95": [
+        -0.016666666666666666,
+        0.005555555555555554
+      ]
+    },
+    "astar_neural_tie_vs_astar": {
+      "difference": 0.1611111111111111,
+      "map_bootstrap_95": [
+        0.10555555555555556,
+        0.21944444444444444
+      ]
+    },
+    "astar_neural_tie_vs_astar_deep": {
+      "difference": -0.055555555555555566,
+      "map_bootstrap_95": [
+        -0.09444444444444446,
+        -0.022222222222222223
+      ]
+    }
+  },
+  "pass": true
+}
