@@ -10,7 +10,7 @@ EXPERIMENT = ROOT / "experiments" / "v25"
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=["test", "run", "audit", "all"])
+    parser.add_argument("stage", choices=["test", "run", "audit", "external", "all"])
     args = parser.parse_args()
     if not __debug__:
         parser.error("Assertions are required for verification")
@@ -19,9 +19,10 @@ def main():
     commands = {
         "test": [["-m", "unittest", "-v", "test_memory"]],
         "run": [["prepare.py"], ["memory.py"]],
+        "external": [["external.py"]],
         "audit": [["audit.py"]],
     }
-    for stage in (["test", "run", "audit"] if args.stage == "all" else [args.stage]):
+    for stage in (["test", "run", "audit", "external"] if args.stage == "all" else [args.stage]):
         for command in commands[stage]:
             subprocess.run([sys.executable, *command], cwd=EXPERIMENT, env=env, check=True)
 
