@@ -19,6 +19,31 @@ python reproduce.py audit
 
 Use Python 3.11 or 3.12, with assertions enabled. Generated traces and SQLite data are placed in the experiment's run directory and are not committed. Runtime depends on hardware. The run command regenerates the prior exclusion list and executes the benchmark; audit replays it. The test command runs six unit tests. The numerical LP solver proposes multipliers; exact integer arithmetic checks their upper bounds.
 
+## External topology benchmark
+
+Run `python reproduce.py external` to benchmark four search policies on Zachary’s
+karate club graph and the Florentine families graph. The unweighted edge lists
+come from [NetworkX 3.4.2](https://github.com/networkx/networkx/blob/networkx-3.4.2/networkx/generators/social.py).
+Each edge is interpreted as a scheduling conflict. Reservation values are synthetic,
+with ten fixed seeds per graph. Each policy gets the same 16-node expansion cap.
+Adaptive search uses threshold 0.12 with no stored witnesses.
+
+Exact max-sum elimination computes the optimum for each instance. The benchmark
+checks each returned assignment and verifies that its reported bounds contain
+the optimum. Shortfall is the mean of (optimum − achieved objective) / optimum
+across the 20 instances. Per-instance results are written to
+`experiments/v25/run/external.json`.
+
+| Policy | Mean objective shortfall | Mean LP calls |
+| --- | ---: | ---: |
+| Cheap bounds | 4.22% | 0.00 |
+| Root LP | 2.91% | 1.00 |
+| Cold adaptive LP | 2.22% | 2.65 |
+| Fresh LP | 2.04% | 10.20 |
+
+These two graphs test transfer to different conflict structures. They provide
+no field measurements of scheduling performance or evidence of a learning advantage.
+
 ## Experimental neural optimization (v2.6)
 
 [experiments/v26](experiments/v26) adds bipartite neural dual prediction, exact witness evaluation and Q-learning for LP escalation. Both learned candidates failed validation promotion; v2.5 remains the default. Run the experimental benchmark separately:

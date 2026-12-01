@@ -22,4 +22,5 @@ jobs:
           path: |
             experiments/v25/run/results.json
             experiments/v25/run/audit.json
+            experiments/v25/run/external.json
           if-no-files-found: error
